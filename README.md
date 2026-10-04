@@ -59,6 +59,36 @@ pipeline. Semantic annotations also feed back into assembly and effect views.
 Assembly, machine effects, semantic effects, and explicit-block IR can each be
 rendered separately for inspection.
 
+### Assembly-only inspection of rc4 or stripped NE executables
+
+Use `--exe` to inspect another executable without loading the typed overrides or
+entering the decompiler:
+
+```sh
+go run . dasm functions --exe /path/to/starsjrc4.exe
+go run . dasm asm --exe /path/to/starsjrc4.exe --name ValidateWaypoints --show-offsets --show-bytes
+go run . dasm asm --exe /path/to/starsjrc4.exe --address 0008:46c8 --length 1146 --show-offsets
+```
+
+Rc4 retains NB09 public names, though it lacks procedure types, locals and source
+lines. The assembly path maps those names through rc4's own segment map, accepts
+C underscore and Pascal uppercase aliases, names imported calls using the input
+directory's `.exports` files, and resolves near and relocated far calls. It does
+not reuse rc3 addresses or infer C signatures.
+
+The function list contains code publics and entries discovered from direct
+calls. Unnamed entries use `sub_<segment>_<offset>` names. With no NB09 metadata,
+discovery starts at the NE entry point; an explicit `--address` can inspect other
+code. Indirect calls and callbacks are not automatically discovered. Code publics
+can also name tables, so listed entries are candidates rather than guaranteed
+function boundaries. Decode windows are bounded by the next known entry, module
+contributions and initialized segment data; `--length` overrides an inferred
+window. Reachable decoding omits unreachable padding, marks unsupported opcodes
+as `DB`, and recognizes the compiler's supported inline switch-table patterns.
+
+`--exe` is supported only by `dasm asm` and `dasm functions`. Existing typed
+analysis and decompilation commands retain their original input model.
+
 ### `cmd`, `dasm/starsenv`, and `dasm/stars`
 
 The `cmd` package exposes the CLI. `starsenv` loads the NB09 database, typed

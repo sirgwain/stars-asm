@@ -10,7 +10,9 @@ decompiled/asm
 decompiled/c
 decompiled/sem
 decompiled/ir
+decompiled/lines
 snippets/
 scripts/zip-src.sh
 *.zip
 starsbox/
+reference/

@@ -59,6 +59,14 @@ func DumpAll(img *asm.ImageNE, sdb *typeinfo.SymbolDB, opt DumpAllOptions) (Dump
 		return strings.Compare(strings.ToLower(a.Name), strings.ToLower(b.Name))
 	})
 
+	labels := make(map[string][]labelExport, len(funcs))
+	switches := make(map[string][]switchExport, len(funcs))
+	exportResolver := symresolve.NewResolver(img, sdb)
+	functionLines := make(map[string]functionLinesExport, len(funcs))
+	linesOutDir := filepath.Join(opt.OutDir, "lines")
+	if err := os.MkdirAll(linesOutDir, 0o755); err != nil {
+		return result, fmt.Errorf("mkdir %s: %w", linesOutDir, err)
+	}
 	result.Functions = make(map[string]DumpAllAnalysis, len(funcs))
 	funcAnalyses := make(map[string]FuncAnalysis, len(funcs))
 	funcCBodies := make(map[string]string, len(funcs))
@@ -239,15 +247,41 @@ func DumpAll(img *asm.ImageNE, sdb *typeinfo.SymbolDB, opt DumpAllOptions) (Dump
 
 	writes := machine.NewWriteSummaries(img, sdb, symresolve.NewResolver(img, sdb))
 	for _, function := range funcs {
+		tags := functionSourceTags(sdb, function)
+		var analysis FuncAnalysis
+		var decoded *asm.DecodedFunc
+		var err error
+		if emitFuncDumps {
+			analysis, err = analyzeFunc(img, sdb, function, templates.DumpOptions{}, writes)
+			if err != nil {
+				return result, fmt.Errorf("analyze %s: %w", function.Name, err)
+			}
+			decoded = analysis.Decoded
+		} else {
+			decoded, err = asm.DecodeFunc(asm.NewFuncContext(img, function))
+			if err != nil {
+				return result, fmt.Errorf("decode %s: %w", function.Name, err)
+			}
+		}
+
+		functionSwitches, err := exportSwitches(sdb, exportResolver, function, decoded, tags)
+		if err != nil {
+			return result, err
+		}
+		switches[function.Name] = functionSwitches
+		functionLabels, err := exportLabels(function, decoded, tags, functionSwitches)
+		if err != nil {
+			return result, err
+		}
+		labels[function.Name] = functionLabels
+		summary, lines := exportFunctionLines(function, decoded, tags)
+		functionLines[function.Name] = summary
+		if err := writeSourceJSON(filepath.Join(linesOutDir, function.Name+".json"), lines); err != nil {
+			return result, err
+		}
 		if !emitFuncDumps {
 			continue
 		}
-
-		analysis, err := analyzeFunc(img, sdb, function, templates.DumpOptions{}, writes)
-		if err != nil {
-			return result, fmt.Errorf("analyze %s: %w", function.Name, err)
-		}
-
 		funcAnalyses[function.Name] = analysis
 		result.Analysis.Merges += analysis.SemAnalysis.Merges
 		result.Analysis.Temps += analysis.SemAnalysis.Temps
@@ -374,6 +408,18 @@ func DumpAll(img *asm.ImageNE, sdb *typeinfo.SymbolDB, opt DumpAllOptions) (Dump
 				return result, fmt.Errorf("close %s: %w", path, err)
 			}
 		}
+	}
+
+	if err := writeSourceJSON(filepath.Join(opt.OutDir, "labels.json"), labels); err != nil {
+		return result, err
+	}
+
+	if err := writeSourceJSON(filepath.Join(opt.OutDir, "switches.json"), switches); err != nil {
+		return result, err
+	}
+
+	if err := writeSourceJSON(filepath.Join(opt.OutDir, "function-lines.json"), functionLines); err != nil {
+		return result, err
 	}
 
 	// dump analysis

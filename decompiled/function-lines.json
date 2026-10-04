@@ -1,0 +1,6770 @@
+{
+  "About": {
+    "file": "stars.c",
+    "addr": "1252",
+    "segment": 4,
+    "firstLine": 748,
+    "lastLine": 846,
+    "len": 716
+  },
+  "AddBackTrailingSpaces": {
+    "file": "utilgen.c",
+    "addr": "280c",
+    "segment": 9,
+    "firstLine": 646,
+    "lastLine": 649,
+    "len": 53
+  },
+  "AddItemToQueue": {
+    "file": "aiutil.c",
+    "addr": "3e50",
+    "segment": 19,
+    "firstLine": 1796,
+    "lastLine": 1849,
+    "len": 1034
+  },
+  "AddMinesToBlockedQueues": {
+    "file": "aiutil.c",
+    "addr": "1792",
+    "segment": 19,
+    "firstLine": 921,
+    "lastLine": 1027,
+    "len": 1379
+  },
+  "AdvanceTutor": {
+    "file": "tutor.c",
+    "addr": "0a30",
+    "segment": 32,
+    "firstLine": 321,
+    "lastLine": 373,
+    "len": 465
+  },
+  "AlertSz": {
+    "file": "utilgen.c",
+    "addr": "2160",
+    "segment": 9,
+    "firstLine": 415,
+    "lastLine": 426,
+    "len": 189
+  },
+  "AnimateAttack": {
+    "file": "vcr.c",
+    "addr": "3ac2",
+    "segment": 30,
+    "firstLine": 1347,
+    "lastLine": 1654,
+    "len": 2646
+  },
+  "AskSaveDialog": {
+    "file": "file.c",
+    "addr": "432a",
+    "segment": 15,
+    "firstLine": 1931,
+    "lastLine": 1955,
+    "len": 196
+  },
+  "AutoFleetOrder": {
+    "file": "ship2.c",
+    "addr": "23c8",
+    "segment": 17,
+    "firstLine": 901,
+    "lastLine": 951,
+    "len": 522
+  },
+  "AutoRouteFleet": {
+    "file": "ship2.c",
+    "addr": "1e52",
+    "segment": 17,
+    "firstLine": 773,
+    "lastLine": 868,
+    "len": 1066
+  },
+  "AutoTerraform": {
+    "file": "turn2.c",
+    "addr": "48f6",
+    "segment": 24,
+    "firstLine": 1479,
+    "lastLine": 1538,
+    "len": 863
+  },
+  "BattlePlansDlg": {
+    "file": "battle.c",
+    "addr": "0652",
+    "segment": 31,
+    "firstLine": 213,
+    "lastLine": 487,
+    "len": 4276
+  },
+  "BattleVCR": {
+    "file": "vcr.c",
+    "addr": "0000",
+    "segment": 30,
+    "firstLine": 41,
+    "lastLine": 130,
+    "len": 652
+  },
+  "BoundPoints": {
+    "file": "utilgen.c",
+    "addr": "2f70",
+    "segment": 9,
+    "firstLine": 847,
+    "lastLine": 867,
+    "len": 292
+  },
+  "BoundsCheckPlayer": {
+    "file": "race.c",
+    "addr": "40ae",
+    "segment": 29,
+    "firstLine": 1951,
+    "lastLine": 2019,
+    "len": 865
+  },
+  "BreedColonistsInTransit": {
+    "file": "turn2.c",
+    "addr": "7e4e",
+    "segment": 24,
+    "firstLine": 2614,
+    "lastLine": 2668,
+    "len": 687
+  },
+  "BringUpHostDlg": {
+    "file": "mdi.c",
+    "addr": "5ffc",
+    "segment": 5,
+    "firstLine": 3083,
+    "lastLine": 3168,
+    "len": 580
+  },
+  "BrowserDlg": {
+    "file": "research.c",
+    "addr": "1ed8",
+    "segment": 28,
+    "firstLine": 756,
+    "lastLine": 987,
+    "len": 2462
+  },
+  "BrowserWndProc": {
+    "file": "research.c",
+    "addr": "2876",
+    "segment": 28,
+    "firstLine": 991,
+    "lastLine": 1050,
+    "len": 591
+  },
+  "BtlDataGet": {
+    "file": "vcr.c",
+    "addr": "0362",
+    "segment": 30,
+    "firstLine": 173,
+    "lastLine": 204,
+    "len": 237
+  },
+  "CAdvantagePoints": {
+    "file": "race.c",
+    "addr": "444c",
+    "segment": 29,
+    "firstLine": 2027,
+    "lastLine": 2259,
+    "len": 2081
+  },
+  "CBattleKills": {
+    "file": "vcr.c",
+    "addr": "062e",
+    "segment": 30,
+    "firstLine": 270,
+    "lastLine": 299,
+    "len": 378
+  },
+  "CBattleUnits": {
+    "file": "vcr.c",
+    "addr": "0450",
+    "segment": 30,
+    "firstLine": 209,
+    "lastLine": 266,
+    "len": 478
+  },
+  "CBattles": {
+    "file": "vcr.c",
+    "addr": "028c",
+    "segment": 30,
+    "firstLine": 135,
+    "lastLine": 167,
+    "len": 213
+  },
+  "CBuildProdItem": {
+    "file": "turn2.c",
+    "addr": "0c92",
+    "segment": 24,
+    "firstLine": 289,
+    "lastLine": 515,
+    "len": 3359
+  },
+  "CFactoriesOperating": {
+    "file": "planet.c",
+    "addr": "74be",
+    "segment": 10,
+    "firstLine": 3004,
+    "lastLine": 3021,
+    "len": 157
+  },
+  "CFindTurnsOutstanding": {
+    "file": "mdi.c",
+    "addr": "6a26",
+    "segment": 5,
+    "firstLine": 3377,
+    "lastLine": 3440,
+    "len": 495
+  },
+  "CLayMinesFromLpfl": {
+    "file": "ship2.c",
+    "addr": "2886",
+    "segment": 17,
+    "firstLine": 1026,
+    "lastLine": 1095,
+    "len": 671
+  },
+  "CMaxDefenses": {
+    "file": "planet.c",
+    "addr": "7710",
+    "segment": 10,
+    "firstLine": 3069,
+    "lastLine": 3081,
+    "len": 157
+  },
+  "CMaxFactories": {
+    "file": "planet.c",
+    "addr": "755c",
+    "segment": 10,
+    "firstLine": 3025,
+    "lastLine": 3039,
+    "len": 187
+  },
+  "CMaxMines": {
+    "file": "planet.c",
+    "addr": "7248",
+    "segment": 10,
+    "firstLine": 2931,
+    "lastLine": 2947,
+    "len": 187
+  },
+  "CMaxOperableDefenses": {
+    "file": "planet.c",
+    "addr": "77ae",
+    "segment": 10,
+    "firstLine": 3085,
+    "lastLine": 3106,
+    "len": 224
+  },
+  "CMaxOperableFactories": {
+    "file": "planet.c",
+    "addr": "7618",
+    "segment": 10,
+    "firstLine": 3043,
+    "lastLine": 3065,
+    "len": 248
+  },
+  "CMaxOperableMines": {
+    "file": "planet.c",
+    "addr": "7304",
+    "segment": 10,
+    "firstLine": 2951,
+    "lastLine": 2975,
+    "len": 248
+  },
+  "CMineFromLpfl": {
+    "file": "ship2.c",
+    "addr": "25d2",
+    "segment": 17,
+    "firstLine": 956,
+    "lastLine": 987,
+    "len": 394
+  },
+  "CMineSweepFromLpfl": {
+    "file": "ship2.c",
+    "addr": "2b26",
+    "segment": 17,
+    "firstLine": 1101,
+    "lastLine": 1120,
+    "len": 212
+  },
+  "CMineSweepFromLphul": {
+    "file": "ship2.c",
+    "addr": "2bfa",
+    "segment": 17,
+    "firstLine": 1126,
+    "lastLine": 1163,
+    "len": 356
+  },
+  "CMinesOperating": {
+    "file": "planet.c",
+    "addr": "73fc",
+    "segment": 10,
+    "firstLine": 2981,
+    "lastLine": 2998,
+    "len": 194
+  },
+  "CParseNumbers": {
+    "file": "utilgen.c",
+    "addr": "6986",
+    "segment": 9,
+    "firstLine": 2668,
+    "lastLine": 2697,
+    "len": 287
+  },
+  "CPlanetsInCircle": {
+    "file": "thing.c",
+    "addr": "02a0",
+    "segment": 35,
+    "firstLine": 92,
+    "lastLine": 132,
+    "len": 430
+  },
+  "CPtsCloakFromLphs": {
+    "file": "ship2.c",
+    "addr": "3170",
+    "segment": 17,
+    "firstLine": 1278,
+    "lastLine": 1343,
+    "len": 518
+  },
+  "CResourcesAtPlanet": {
+    "file": "planet.c",
+    "addr": "788e",
+    "segment": 10,
+    "firstLine": 3110,
+    "lastLine": 3160,
+    "len": 641
+  },
+  "CShipsScanVis": {
+    "file": "scan.c",
+    "addr": "4bf4",
+    "segment": 12,
+    "firstLine": 1795,
+    "lastLine": 1842,
+    "len": 647
+  },
+  "CTorpHit": {
+    "file": "battle.c",
+    "addr": "6790",
+    "segment": 31,
+    "firstLine": 2473,
+    "lastLine": 2521,
+    "len": 539
+  },
+  "CTurnsOutSafe": {
+    "file": "mdi.c",
+    "addr": "6996",
+    "segment": 5,
+    "firstLine": 3357,
+    "lastLine": 3374,
+    "len": 143
+  },
+  "CalcPctSurvive": {
+    "file": "util.c",
+    "addr": "02f6",
+    "segment": 8,
+    "firstLine": 113,
+    "lastLine": 148,
+    "len": 432
+  },
+  "CalcPlanetMaxPop": {
+    "file": "planet.c",
+    "addr": "7096",
+    "segment": 10,
+    "firstLine": 2892,
+    "lastLine": 2928,
+    "len": 433
+  },
+  "CalcPlayerScore": {
+    "file": "util.c",
+    "addr": "58a6",
+    "segment": 8,
+    "firstLine": 2308,
+    "lastLine": 2409,
+    "len": 1299
+  },
+  "CancelMemRt": {
+    "file": "log.c",
+    "addr": "a108",
+    "segment": 10,
+    "firstLine": 669,
+    "lastLine": 673,
+    "len": 40
+  },
+  "CchGetETA": {
+    "file": "util.c",
+    "addr": "3bc8",
+    "segment": 8,
+    "firstLine": 1533,
+    "lastLine": 1608,
+    "len": 595
+  },
+  "CchGetString": {
+    "file": "utilgen.c",
+    "addr": "221e",
+    "segment": 9,
+    "firstLine": 429,
+    "lastLine": 440,
+    "len": 85
+  },
+  "CchTutorString": {
+    "file": "tutor2.c",
+    "addr": "5a14",
+    "segment": 33,
+    "firstLine": 17,
+    "lastLine": 84,
+    "len": 362
+  },
+  "ChFromNybble": {
+    "file": "utilgen.c",
+    "addr": "49ea",
+    "segment": 9,
+    "firstLine": 1616,
+    "lastLine": 1640,
+    "len": 175
+  },
+  "ChangeMainObjSel": {
+    "file": "planet.c",
+    "addr": "3e7a",
+    "segment": 10,
+    "firstLine": 1571,
+    "lastLine": 1686,
+    "len": 1061
+  },
+  "ChangeProduction": {
+    "file": "produce.c",
+    "addr": "0000",
+    "segment": 27,
+    "firstLine": 24,
+    "lastLine": 79,
+    "len": 349
+  },
+  "ChangeScanSel": {
+    "file": "scan.c",
+    "addr": "8cc4",
+    "segment": 12,
+    "firstLine": 3501,
+    "lastLine": 3599,
+    "len": 983
+  },
+  "CheckAiShdefStatus": {
+    "file": "aiutil.c",
+    "addr": "9b10",
+    "segment": 19,
+    "firstLine": 3864,
+    "lastLine": 3896,
+    "len": 341
+  },
+  "CheckInitiative": {
+    "file": "battle.c",
+    "addr": "3e68",
+    "segment": 31,
+    "firstLine": 1420,
+    "lastLine": 1430,
+    "len": 89
+  },
+  "CheckTarget": {
+    "file": "battle.c",
+    "addr": "212a",
+    "segment": 31,
+    "firstLine": 699,
+    "lastLine": 732,
+    "len": 543
+  },
+  "CheckWeapons": {
+    "file": "battle.c",
+    "addr": "3ec2",
+    "segment": 31,
+    "firstLine": 1433,
+    "lastLine": 1609,
+    "len": 1553
+  },
+  "ChgCargo": {
+    "file": "ship.c",
+    "addr": "6034",
+    "segment": 11,
+    "firstLine": 2346,
+    "lastLine": 2451,
+    "len": 1176
+  },
+  "ChgPopFromPlanet": {
+    "file": "util.c",
+    "addr": "7082",
+    "segment": 8,
+    "firstLine": 2850,
+    "lastLine": 2958,
+    "len": 1375
+  },
+  "ChopLastWord": {
+    "file": "utilgen.c",
+    "addr": "2842",
+    "segment": 9,
+    "firstLine": 653,
+    "lastLine": 663,
+    "len": 132
+  },
+  "ChopTrailingSpaces": {
+    "file": "utilgen.c",
+    "addr": "28c6",
+    "segment": 9,
+    "firstLine": 667,
+    "lastLine": 670,
+    "len": 54
+  },
+  "ClearAiCurrentTask": {
+    "file": "aiutil.c",
+    "addr": "60c0",
+    "segment": 19,
+    "firstLine": 2565,
+    "lastLine": 2570,
+    "len": 80
+  },
+  "ClearFile": {
+    "file": "util.c",
+    "addr": "7f6a",
+    "segment": 8,
+    "firstLine": 3213,
+    "lastLine": 3226,
+    "len": 123
+  },
+  "ClickInPlanetOrders": {
+    "file": "planet.c",
+    "addr": "515c",
+    "segment": 10,
+    "firstLine": 2043,
+    "lastLine": 2220,
+    "len": 1825
+  },
+  "ClickInShipOrders": {
+    "file": "ship.c",
+    "addr": "7cda",
+    "segment": 11,
+    "firstLine": 3023,
+    "lastLine": 3496,
+    "len": 5259
+  },
+  "CommaFormatLong": {
+    "file": "utilgen.c",
+    "addr": "2440",
+    "segment": 9,
+    "firstLine": 500,
+    "lastLine": 531,
+    "len": 243
+  },
+  "CommandHandler": {
+    "file": "mdi.c",
+    "addr": "2f7a",
+    "segment": 5,
+    "firstLine": 1572,
+    "lastLine": 2687,
+    "len": 9211
+  },
+  "ComputeShdefPowers": {
+    "file": "util.c",
+    "addr": "0e4e",
+    "segment": 8,
+    "firstLine": 405,
+    "lastLine": 415,
+    "len": 214
+  },
+  "CostOfDevelopingItem": {
+    "file": "research.c",
+    "addr": "66e0",
+    "segment": 28,
+    "firstLine": 2587,
+    "lastLine": 2625,
+    "len": 484
+  },
+  "CplrBattle": {
+    "file": "battle.c",
+    "addr": "2952",
+    "segment": 31,
+    "firstLine": 861,
+    "lastLine": 1151,
+    "len": 2633
+  },
+  "CreateBackupDir": {
+    "file": "turn2.c",
+    "addr": "6dca",
+    "segment": 24,
+    "firstLine": 2267,
+    "lastLine": 2288,
+    "len": 210
+  },
+  "CreateChildWindows": {
+    "file": "mdi.c",
+    "addr": "038c",
+    "segment": 5,
+    "firstLine": 218,
+    "lastLine": 291,
+    "len": 841
+  },
+  "CreateRandomRace": {
+    "file": "race.c",
+    "addr": "5b08",
+    "segment": 29,
+    "firstLine": 2648,
+    "lastLine": 2889,
+    "len": 2764
+  },
+  "CreateSalvage": {
+    "file": "battle.c",
+    "addr": "7ee8",
+    "segment": 31,
+    "firstLine": 2977,
+    "lastLine": 3036,
+    "len": 747
+  },
+  "CreateShip": {
+    "file": "turn2.c",
+    "addr": "2fd6",
+    "segment": 24,
+    "firstLine": 942,
+    "lastLine": 946,
+    "len": 142
+  },
+  "CreateStartupShip": {
+    "file": "create.c",
+    "addr": "4690",
+    "segment": 16,
+    "firstLine": 1254,
+    "lastLine": 1277,
+    "len": 386
+  },
+  "CreateTutorWorld": {
+    "file": "create.c",
+    "addr": "5e5e",
+    "segment": 16,
+    "firstLine": 1755,
+    "lastLine": 1800,
+    "len": 452
+  },
+  "CshQueued": {
+    "file": "ship.c",
+    "addr": "c82c",
+    "segment": 11,
+    "firstLine": 4521,
+    "lastLine": 4547,
+    "len": 457
+  },
+  "CtrPointScan": {
+    "file": "scan.c",
+    "addr": "7278",
+    "segment": 12,
+    "firstLine": 2800,
+    "lastLine": 2865,
+    "len": 469
+  },
+  "CtrTextOut": {
+    "file": "utilgen.c",
+    "addr": "2534",
+    "segment": 9,
+    "firstLine": 535,
+    "lastLine": 544,
+    "len": 92
+  },
+  "DGetDistance": {
+    "file": "util.c",
+    "addr": "3fe4",
+    "segment": 8,
+    "firstLine": 1670,
+    "lastLine": 1677,
+    "len": 139
+  },
+  "DecorateHullName": {
+    "file": "util.c",
+    "addr": "5e0e",
+    "segment": 8,
+    "firstLine": 2426,
+    "lastLine": 2466,
+    "len": 368
+  },
+  "DecorateMsgTitleBar": {
+    "file": "msg.c",
+    "addr": "799c",
+    "segment": 7,
+    "firstLine": 839,
+    "lastLine": 946,
+    "len": 1007
+  },
+  "Delay": {
+    "file": "vcr.c",
+    "addr": "3a3e",
+    "segment": 30,
+    "firstLine": 1330,
+    "lastLine": 1344,
+    "len": 131
+  },
+  "DeleteCurWayPoint": {
+    "file": "ship.c",
+    "addr": "9b08",
+    "segment": 11,
+    "firstLine": 3741,
+    "lastLine": 3807,
+    "len": 799
+  },
+  "DeleteWpFar": {
+    "file": "ship.c",
+    "addr": "9e28",
+    "segment": 11,
+    "firstLine": 3812,
+    "lastLine": 3835,
+    "len": 444
+  },
+  "DestroyAllIshdef": {
+    "file": "ship.c",
+    "addr": "c336",
+    "segment": 11,
+    "firstLine": 4407,
+    "lastLine": 4474,
+    "len": 687
+  },
+  "DestroyAllIshdefSB": {
+    "file": "ship.c",
+    "addr": "c280",
+    "segment": 11,
+    "firstLine": 4392,
+    "lastLine": 4403,
+    "len": 182
+  },
+  "DestroyCurGame": {
+    "file": "file.c",
+    "addr": "44b0",
+    "segment": 15,
+    "firstLine": 1979,
+    "lastLine": 2096,
+    "len": 924
+  },
+  "DiaganolTextOut": {
+    "file": "utilgen.c",
+    "addr": "2afa",
+    "segment": 9,
+    "firstLine": 725,
+    "lastLine": 826,
+    "len": 1042
+  },
+  "DibBlt": {
+    "file": "utilgen.c",
+    "addr": "4db8",
+    "segment": 9,
+    "firstLine": 1767,
+    "lastLine": 1798,
+    "len": 215
+  },
+  "DibFromBitmap": {
+    "file": "utilgen.c",
+    "addr": "4e90",
+    "segment": 9,
+    "firstLine": 1814,
+    "lastLine": 1918,
+    "len": 912
+  },
+  "DibNumColors": {
+    "file": "utilgen.c",
+    "addr": "4a9a",
+    "segment": 9,
+    "firstLine": 1644,
+    "lastLine": 1676,
+    "len": 181
+  },
+  "DirtyGame": {
+    "file": "log.c",
+    "addr": "a228",
+    "segment": 10,
+    "firstLine": 711,
+    "lastLine": 718,
+    "len": 54
+  },
+  "DiscoverNewMinerals": {
+    "file": "turn2.c",
+    "addr": "5e0c",
+    "segment": 24,
+    "firstLine": 1941,
+    "lastLine": 1961,
+    "len": 238
+  },
+  "DisplayComponentInfo": {
+    "file": "research.c",
+    "addr": "2ac6",
+    "segment": 28,
+    "firstLine": 1054,
+    "lastLine": 2547,
+    "len": 15079
+  },
+  "DoAiTurn": {
+    "file": "ai.c",
+    "addr": "0000",
+    "segment": 18,
+    "firstLine": 26,
+    "lastLine": 133,
+    "len": 750
+  },
+  "DoAutomitronAiTurn": {
+    "file": "ai2.c",
+    "addr": "01e0",
+    "segment": 20,
+    "firstLine": 237,
+    "lastLine": 762,
+    "len": 5975
+  },
+  "DoBattles": {
+    "file": "battle.c",
+    "addr": "3a26",
+    "segment": 31,
+    "firstLine": 1302,
+    "lastLine": 1349,
+    "len": 495
+  },
+  "DoBombing": {
+    "file": "battle.c",
+    "addr": "aefa",
+    "segment": 31,
+    "firstLine": 4177,
+    "lastLine": 4429,
+    "len": 3993
+  },
+  "DoCyberAiTurn": {
+    "file": "ai4.c",
+    "addr": "002a",
+    "segment": 22,
+    "firstLine": 109,
+    "lastLine": 780,
+    "len": 6733
+  },
+  "DoCyberFreighter": {
+    "file": "ai4.c",
+    "addr": "37b0",
+    "segment": 22,
+    "firstLine": 1440,
+    "lastLine": 1560,
+    "len": 1360
+  },
+  "DoCyberPackets": {
+    "file": "ai4.c",
+    "addr": "1a78",
+    "segment": 22,
+    "firstLine": 793,
+    "lastLine": 1033,
+    "len": 3505
+  },
+  "DoMacintiAiTurn": {
+    "file": "ai3.c",
+    "addr": "0008",
+    "segment": 21,
+    "firstLine": 69,
+    "lastLine": 1055,
+    "len": 10749
+  },
+  "DoMaidAiTurn": {
+    "file": "ai2.c",
+    "addr": "0000",
+    "segment": 20,
+    "firstLine": 15,
+    "lastLine": 105,
+    "len": 99
+  },
+  "DoOrders": {
+    "file": "turn.c",
+    "addr": "179a",
+    "segment": 23,
+    "firstLine": 603,
+    "lastLine": 642,
+    "len": 346
+  },
+  "DoRobotoidAiTurn": {
+    "file": "ai.c",
+    "addr": "0312",
+    "segment": 18,
+    "firstLine": 220,
+    "lastLine": 868,
+    "len": 7201
+  },
+  "DoRototillAiTurn": {
+    "file": "ai2.c",
+    "addr": "1e22",
+    "segment": 20,
+    "firstLine": 861,
+    "lastLine": 1280,
+    "len": 4605
+  },
+  "DoThingInteractions": {
+    "file": "thing.c",
+    "addr": "0b3a",
+    "segment": 35,
+    "firstLine": 320,
+    "lastLine": 681,
+    "len": 3931
+  },
+  "DoTurinDroneAiTurn": {
+    "file": "ai.c",
+    "addr": "3670",
+    "segment": 18,
+    "firstLine": 1511,
+    "lastLine": 2260,
+    "len": 8777
+  },
+  "DpFromPtokBrcToBrc": {
+    "file": "battle.c",
+    "addr": "4d2e",
+    "segment": 31,
+    "firstLine": 1780,
+    "lastLine": 1880,
+    "len": 1508
+  },
+  "DpOfLpflIshdef": {
+    "file": "util.c",
+    "addr": "0746",
+    "segment": 8,
+    "firstLine": 225,
+    "lastLine": 235,
+    "len": 184
+  },
+  "DpShieldOfShdef": {
+    "file": "util.c",
+    "addr": "0f24",
+    "segment": 8,
+    "firstLine": 418,
+    "lastLine": 449,
+    "len": 469
+  },
+  "DrawABunchOfStars": {
+    "file": "util.c",
+    "addr": "5fe2",
+    "segment": 8,
+    "firstLine": 2485,
+    "lastLine": 2542,
+    "len": 669
+  },
+  "DrawBitmapButton": {
+    "file": "tb.c",
+    "addr": "078c",
+    "segment": 14,
+    "firstLine": 316,
+    "lastLine": 374,
+    "len": 902
+  },
+  "DrawBtn": {
+    "file": "utilgen.c",
+    "addr": "38b8",
+    "segment": 9,
+    "firstLine": 1080,
+    "lastLine": 1287,
+    "len": 2190
+  },
+  "DrawBuildSelComp": {
+    "file": "build.c",
+    "addr": "3ab2",
+    "segment": 26,
+    "firstLine": 1484,
+    "lastLine": 1677,
+    "len": 2100
+  },
+  "DrawBuildSelHull": {
+    "file": "build.c",
+    "addr": "451e",
+    "segment": 26,
+    "firstLine": 1746,
+    "lastLine": 2071,
+    "len": 3771
+  },
+  "DrawCBEntireItem": {
+    "file": "planet.c",
+    "addr": "6128",
+    "segment": 10,
+    "firstLine": 2478,
+    "lastLine": 2496,
+    "len": 223
+  },
+  "DrawDiamond": {
+    "file": "mine.c",
+    "addr": "4b60",
+    "segment": 6,
+    "firstLine": 1648,
+    "lastLine": 1698,
+    "len": 526
+  },
+  "DrawDlgLBEntireItem": {
+    "file": "build.c",
+    "addr": "59f0",
+    "segment": 26,
+    "firstLine": 2197,
+    "lastLine": 2233,
+    "len": 534
+  },
+  "DrawFleetBitmap": {
+    "file": "ship.c",
+    "addr": "490e",
+    "segment": 11,
+    "firstLine": 1741,
+    "lastLine": 1835,
+    "len": 1254
+  },
+  "DrawFleetCargoXferSide": {
+    "file": "ship.c",
+    "addr": "72de",
+    "segment": 11,
+    "firstLine": 2769,
+    "lastLine": 2875,
+    "len": 1096
+  },
+  "DrawFleetComp": {
+    "file": "ship.c",
+    "addr": "1e72",
+    "segment": 11,
+    "firstLine": 823,
+    "lastLine": 956,
+    "len": 1513
+  },
+  "DrawFleetGauge": {
+    "file": "ship.c",
+    "addr": "44b6",
+    "segment": 11,
+    "firstLine": 1637,
+    "lastLine": 1736,
+    "len": 1112
+  },
+  "DrawFleetShipsXferSide": {
+    "file": "ship.c",
+    "addr": "7726",
+    "segment": 11,
+    "firstLine": 2879,
+    "lastLine": 2936,
+    "len": 675
+  },
+  "DrawFuzzyBorder": {
+    "file": "utilgen.c",
+    "addr": "427a",
+    "segment": 9,
+    "firstLine": 1337,
+    "lastLine": 1359,
+    "len": 303
+  },
+  "DrawHistoryReport": {
+    "file": "report.c",
+    "addr": "2494",
+    "segment": 34,
+    "firstLine": 1097,
+    "lastLine": 1329,
+    "len": 2815
+  },
+  "DrawHostDialog2": {
+    "file": "mdi.c",
+    "addr": "6240",
+    "segment": 5,
+    "firstLine": 3172,
+    "lastLine": 3262,
+    "len": 1094
+  },
+  "DrawHostOptions": {
+    "file": "mdi.c",
+    "addr": "7706",
+    "segment": 5,
+    "firstLine": 3727,
+    "lastLine": 3849,
+    "len": 15
+  },
+  "DrawLockLight": {
+    "file": "scan.c",
+    "addr": "6b00",
+    "segment": 12,
+    "firstLine": 2551,
+    "lastLine": 2572,
+    "len": 275
+  },
+  "DrawMassWarpGauge": {
+    "file": "planet.c",
+    "addr": "2afa",
+    "segment": 10,
+    "firstLine": 1064,
+    "lastLine": 1101,
+    "len": 317
+  },
+  "DrawMineSurvey": {
+    "file": "mine.c",
+    "addr": "065a",
+    "segment": 6,
+    "firstLine": 234,
+    "lastLine": 1102,
+    "len": 12625
+  },
+  "DrawMineralItem": {
+    "file": "report.c",
+    "addr": "4ebe",
+    "segment": 34,
+    "firstLine": 2065,
+    "lastLine": 2081,
+    "len": 161
+  },
+  "DrawNewGame2": {
+    "file": "create.c",
+    "addr": "9556",
+    "segment": 16,
+    "firstLine": 3197,
+    "lastLine": 3299,
+    "len": 1181
+  },
+  "DrawNewGame3": {
+    "file": "create.c",
+    "addr": "9d5e",
+    "segment": 16,
+    "firstLine": 3410,
+    "lastLine": 3535,
+    "len": 1201
+  },
+  "DrawPlanShip": {
+    "file": "planet.c",
+    "addr": "0d16",
+    "segment": 10,
+    "firstLine": 405,
+    "lastLine": 496,
+    "len": 880
+  },
+  "DrawPlanShipBitmap": {
+    "file": "planet.c",
+    "addr": "3336",
+    "segment": 10,
+    "firstLine": 1290,
+    "lastLine": 1382,
+    "len": 1095
+  },
+  "DrawPlanetMinSum": {
+    "file": "planet.c",
+    "addr": "12b2",
+    "segment": 10,
+    "firstLine": 549,
+    "lastLine": 641,
+    "len": 1123
+  },
+  "DrawPlanetPrintDot": {
+    "file": "util.c",
+    "addr": "7e44",
+    "segment": 8,
+    "firstLine": 3189,
+    "lastLine": 3206,
+    "len": 293
+  },
+  "DrawPlanetProduction": {
+    "file": "planet.c",
+    "addr": "2c38",
+    "segment": 10,
+    "firstLine": 1105,
+    "lastLine": 1232,
+    "len": 1235
+  },
+  "DrawPlanetShipList": {
+    "file": "planet.c",
+    "addr": "377e",
+    "segment": 10,
+    "firstLine": 1386,
+    "lastLine": 1545,
+    "len": 1646
+  },
+  "DrawPlanetStarbase": {
+    "file": "planet.c",
+    "addr": "22cc",
+    "segment": 10,
+    "firstLine": 881,
+    "lastLine": 1060,
+    "len": 2094
+  },
+  "DrawPlanetStats": {
+    "file": "planet.c",
+    "addr": "1716",
+    "segment": 10,
+    "firstLine": 647,
+    "lastLine": 852,
+    "len": 2783
+  },
+  "DrawPlanetXferSide": {
+    "file": "ship.c",
+    "addr": "79ca",
+    "segment": 11,
+    "firstLine": 2940,
+    "lastLine": 3017,
+    "len": 784
+  },
+  "DrawPopup": {
+    "file": "popup.c",
+    "addr": "01c0",
+    "segment": 25,
+    "firstLine": 94,
+    "lastLine": 306,
+    "len": 2748
+  },
+  "DrawProductionDlg": {
+    "file": "produce.c",
+    "addr": "35dc",
+    "segment": 27,
+    "firstLine": 903,
+    "lastLine": 1011,
+    "len": 1315
+  },
+  "DrawProductionItem": {
+    "file": "planet.c",
+    "addr": "6208",
+    "segment": 10,
+    "firstLine": 2500,
+    "lastLine": 2668,
+    "len": 1162
+  },
+  "DrawProgressGauge": {
+    "file": "utilgen.c",
+    "addr": "65f6",
+    "segment": 9,
+    "firstLine": 2548,
+    "lastLine": 2622,
+    "len": 614
+  },
+  "DrawRace2": {
+    "file": "race.c",
+    "addr": "179a",
+    "segment": 29,
+    "firstLine": 838,
+    "lastLine": 1045,
+    "len": 2506
+  },
+  "DrawRace3": {
+    "file": "race.c",
+    "addr": "2aa4",
+    "segment": 29,
+    "firstLine": 1327,
+    "lastLine": 1453,
+    "len": 1299
+  },
+  "DrawRaceAdvantagePoints": {
+    "file": "race.c",
+    "addr": "55c6",
+    "segment": 29,
+    "firstLine": 2496,
+    "lastLine": 2558,
+    "len": 706
+  },
+  "DrawRadarCircle": {
+    "file": "scan.c",
+    "addr": "4e7c",
+    "segment": 12,
+    "firstLine": 1846,
+    "lastLine": 1964,
+    "len": 1423
+  },
+  "DrawReport": {
+    "file": "report.c",
+    "addr": "0bae",
+    "segment": 34,
+    "firstLine": 501,
+    "lastLine": 576,
+    "len": 951
+  },
+  "DrawReportItem": {
+    "file": "report.c",
+    "addr": "3398",
+    "segment": 34,
+    "firstLine": 1508,
+    "lastLine": 2062,
+    "len": 6950
+  },
+  "DrawResearchDlg": {
+    "file": "research.c",
+    "addr": "090a",
+    "segment": 28,
+    "firstLine": 253,
+    "lastLine": 614,
+    "len": 4481
+  },
+  "DrawScanFleetCount": {
+    "file": "scan.c",
+    "addr": "47d2",
+    "segment": 12,
+    "firstLine": 1682,
+    "lastLine": 1791,
+    "len": 1058
+  },
+  "DrawScanXorLines": {
+    "file": "scan.c",
+    "addr": "8af6",
+    "segment": 12,
+    "firstLine": 3447,
+    "lastLine": 3480,
+    "len": 355
+  },
+  "DrawScanner": {
+    "file": "scan.c",
+    "addr": "108a",
+    "segment": 12,
+    "firstLine": 576,
+    "lastLine": 1678,
+    "len": 14151
+  },
+  "DrawScannerSBar": {
+    "file": "scan.c",
+    "addr": "62d8",
+    "segment": 12,
+    "firstLine": 2317,
+    "lastLine": 2547,
+    "len": 2087
+  },
+  "DrawScoreReport": {
+    "file": "report.c",
+    "addr": "1e0c",
+    "segment": 34,
+    "firstLine": 964,
+    "lastLine": 1093,
+    "len": 1672
+  },
+  "DrawSelectionArrow": {
+    "file": "mine.c",
+    "addr": "4a68",
+    "segment": 6,
+    "firstLine": 1624,
+    "lastLine": 1644,
+    "len": 247
+  },
+  "DrawShipCargo": {
+    "file": "ship.c",
+    "addr": "1a54",
+    "segment": 11,
+    "firstLine": 733,
+    "lastLine": 817,
+    "len": 1054
+  },
+  "DrawShipOrders": {
+    "file": "ship.c",
+    "addr": "0000",
+    "segment": 11,
+    "firstLine": 45,
+    "lastLine": 263,
+    "len": 2322
+  },
+  "DrawShipPlanet": {
+    "file": "ship.c",
+    "addr": "17b6",
+    "segment": 11,
+    "firstLine": 658,
+    "lastLine": 729,
+    "len": 669
+  },
+  "DrawShipScanPath": {
+    "file": "scan.c",
+    "addr": "540c",
+    "segment": 12,
+    "firstLine": 1974,
+    "lastLine": 2307,
+    "len": 3788
+  },
+  "DrawShipWayPtOrders": {
+    "file": "ship.c",
+    "addr": "0912",
+    "segment": 11,
+    "firstLine": 268,
+    "lastLine": 653,
+    "len": 3747
+  },
+  "DrawSlotDlg": {
+    "file": "build.c",
+    "addr": "2650",
+    "segment": 26,
+    "firstLine": 938,
+    "lastLine": 1164,
+    "len": 2586
+  },
+  "DrawThingGauge": {
+    "file": "thing.c",
+    "addr": "044e",
+    "segment": 35,
+    "firstLine": 136,
+    "lastLine": 200,
+    "len": 509
+  },
+  "DrawThingXferSide": {
+    "file": "ship.c",
+    "addr": "7088",
+    "segment": 11,
+    "firstLine": 2706,
+    "lastLine": 2765,
+    "len": 597
+  },
+  "DrawToolbar": {
+    "file": "tb.c",
+    "addr": "06f0",
+    "segment": 14,
+    "firstLine": 286,
+    "lastLine": 310,
+    "len": 156
+  },
+  "DrawTutorText": {
+    "file": "tutor.c",
+    "addr": "03c0",
+    "segment": 32,
+    "firstLine": 144,
+    "lastLine": 210,
+    "len": 756
+  },
+  "DrawVCR": {
+    "file": "vcr.c",
+    "addr": "1c62",
+    "segment": 30,
+    "firstLine": 851,
+    "lastLine": 1327,
+    "len": 7644
+  },
+  "DrawVCReport": {
+    "file": "report.c",
+    "addr": "168e",
+    "segment": 34,
+    "firstLine": 780,
+    "lastLine": 960,
+    "len": 1918
+  },
+  "DrawXferDlg": {
+    "file": "ship.c",
+    "addr": "6908",
+    "segment": 11,
+    "firstLine": 2534,
+    "lastLine": 2578,
+    "len": 573
+  },
+  "DropColonists": {
+    "file": "turn2.c",
+    "addr": "34e2",
+    "segment": 24,
+    "firstLine": 1044,
+    "lastLine": 1367,
+    "len": 3945
+  },
+  "DropSalvage": {
+    "file": "battle.c",
+    "addr": "24dc",
+    "segment": 31,
+    "firstLine": 775,
+    "lastLine": 851,
+    "len": 1142
+  },
+  "DumpFleets": {
+    "file": "report.c",
+    "addr": "9530",
+    "segment": 34,
+    "firstLine": 3966,
+    "lastLine": 4186,
+    "len": 3217
+  },
+  "DumpPlanets": {
+    "file": "report.c",
+    "addr": "86e4",
+    "segment": 34,
+    "firstLine": 3674,
+    "lastLine": 3962,
+    "len": 3659
+  },
+  "DumpUniverse": {
+    "file": "report.c",
+    "addr": "851e",
+    "segment": 34,
+    "firstLine": 3614,
+    "lastLine": 3670,
+    "len": 453
+  },
+  "DxOfBtn": {
+    "file": "tb.c",
+    "addr": "0bb2",
+    "segment": 14,
+    "firstLine": 405,
+    "lastLine": 426,
+    "len": 135
+  },
+  "DxReportColHdr": {
+    "file": "report.c",
+    "addr": "305e",
+    "segment": 34,
+    "firstLine": 1363,
+    "lastLine": 1504,
+    "len": 826
+  },
+  "DxStreamTextOut": {
+    "file": "utilgen.c",
+    "addr": "2590",
+    "segment": 9,
+    "firstLine": 551,
+    "lastLine": 564,
+    "len": 109
+  },
+  "DxyFromSpdRound": {
+    "file": "battle.c",
+    "addr": "8b28",
+    "segment": 31,
+    "firstLine": 3299,
+    "lastLine": 3318,
+    "len": 163
+  },
+  "DxyMoveTokTo": {
+    "file": "battle.c",
+    "addr": "5f18",
+    "segment": 31,
+    "firstLine": 2230,
+    "lastLine": 2469,
+    "len": 2167
+  },
+  "DzFromBrcBrc": {
+    "file": "battle.c",
+    "addr": "4ca8",
+    "segment": 31,
+    "firstLine": 1767,
+    "lastLine": 1776,
+    "len": 134
+  },
+  "DzMoveRangeToConsider": {
+    "file": "battle.c",
+    "addr": "5312",
+    "segment": 31,
+    "firstLine": 1889,
+    "lastLine": 1974,
+    "len": 966
+  },
+  "EnableVCRButtons": {
+    "file": "vcr.c",
+    "addr": "48f6",
+    "segment": 30,
+    "firstLine": 1724,
+    "lastLine": 1735,
+    "len": 200
+  },
+  "EnableZipBtns": {
+    "file": "ship2.c",
+    "addr": "0832",
+    "segment": 17,
+    "firstLine": 234,
+    "lastLine": 240,
+    "len": 77
+  },
+  "EnableZipProdBtns": {
+    "file": "produce.c",
+    "addr": "5df0",
+    "segment": 27,
+    "firstLine": 1762,
+    "lastLine": 1768,
+    "len": 103
+  },
+  "EndTutor": {
+    "file": "tutor.c",
+    "addr": "0c02",
+    "segment": 32,
+    "firstLine": 376,
+    "lastLine": 390,
+    "len": 141
+  },
+  "EnsureAiStarbaseDesigns": {
+    "file": "aiutil.c",
+    "addr": "7222",
+    "segment": 19,
+    "firstLine": 3000,
+    "lastLine": 3083,
+    "len": 1126
+  },
+  "EnsureAis": {
+    "file": "mdi.c",
+    "addr": "56bc",
+    "segment": 5,
+    "firstLine": 2771,
+    "lastLine": 2826,
+    "len": 477
+  },
+  "EnsureCAShdefs": {
+    "file": "ai2.c",
+    "addr": "3020",
+    "segment": 20,
+    "firstLine": 1283,
+    "lastLine": 1284,
+    "len": 15
+  },
+  "EnsureCyberAiShdefs": {
+    "file": "ai4.c",
+    "addr": "4826",
+    "segment": 22,
+    "firstLine": 1862,
+    "lastLine": 1984,
+    "len": 1684
+  },
+  "EnsureISShdefs": {
+    "file": "ai2.c",
+    "addr": "1938",
+    "segment": 20,
+    "firstLine": 765,
+    "lastLine": 841,
+    "len": 1258
+  },
+  "EnsureMacintiShdefs": {
+    "file": "ai3.c",
+    "addr": "2b3c",
+    "segment": 21,
+    "firstLine": 1151,
+    "lastLine": 1300,
+    "len": 2096
+  },
+  "EnsureMacintiStarbaseDesigns": {
+    "file": "aiutil.c",
+    "addr": "76e4",
+    "segment": 19,
+    "firstLine": 3127,
+    "lastLine": 3234,
+    "len": 1253
+  },
+  "EnsureRobotoidShdefs": {
+    "file": "ai.c",
+    "addr": "20ae",
+    "segment": 18,
+    "firstLine": 976,
+    "lastLine": 1114,
+    "len": 2016
+  },
+  "EnsureTileSize": {
+    "file": "planet.c",
+    "addr": "587e",
+    "segment": 10,
+    "firstLine": 2224,
+    "lastLine": 2283,
+    "len": 770
+  },
+  "EnsureTurinDroneShdefs": {
+    "file": "ai.c",
+    "addr": "58ba",
+    "segment": 18,
+    "firstLine": 2263,
+    "lastLine": 2360,
+    "len": 1656
+  },
+  "EnumLogRts": {
+    "file": "log.c",
+    "addr": "d6e0",
+    "segment": 10,
+    "firstLine": 2118,
+    "lastLine": 2137,
+    "len": 163
+  },
+  "EstFuelUse": {
+    "file": "ship.c",
+    "addr": "9fe4",
+    "segment": 11,
+    "firstLine": 3839,
+    "lastLine": 3956,
+    "len": 1819
+  },
+  "EstMineralsMined": {
+    "file": "mine.c",
+    "addr": "5362",
+    "segment": 6,
+    "firstLine": 1844,
+    "lastLine": 1973,
+    "len": 1688
+  },
+  "EstimateItemProdSched": {
+    "file": "produce.c",
+    "addr": "4f40",
+    "segment": 27,
+    "firstLine": 1372,
+    "lastLine": 1511,
+    "len": 1359
+  },
+  "ExecuteButton": {
+    "file": "tb.c",
+    "addr": "0db6",
+    "segment": 14,
+    "firstLine": 484,
+    "lastLine": 787,
+    "len": 2250
+  },
+  "ExecuteReportClick": {
+    "file": "report.c",
+    "addr": "7cd6",
+    "segment": 34,
+    "firstLine": 3345,
+    "lastLine": 3607,
+    "len": 2120
+  },
+  "ExpandRc": {
+    "file": "utilgen.c",
+    "addr": "2f0c",
+    "segment": 9,
+    "firstLine": 830,
+    "lastLine": 835,
+    "len": 50
+  },
+  "FAIFling": {
+    "file": "aiutil.c",
+    "addr": "7dd6",
+    "segment": 19,
+    "firstLine": 3289,
+    "lastLine": 3387,
+    "len": 1666
+  },
+  "FAddPacketToQueue": {
+    "file": "ai4.c",
+    "addr": "2bc0",
+    "segment": 22,
+    "firstLine": 1214,
+    "lastLine": 1240,
+    "len": 290
+  },
+  "FAddWayPoint": {
+    "file": "scan.c",
+    "addr": "7504",
+    "segment": 12,
+    "firstLine": 2893,
+    "lastLine": 3020,
+    "len": 1300
+  },
+  "FAppendFile": {
+    "file": "save.c",
+    "addr": "704e",
+    "segment": 15,
+    "firstLine": 596,
+    "lastLine": 602,
+    "len": 77
+  },
+  "FAskKillTutor": {
+    "file": "tutor.c",
+    "addr": "0f36",
+    "segment": 32,
+    "firstLine": 457,
+    "lastLine": 469,
+    "len": 93
+  },
+  "FAttack": {
+    "file": "battle.c",
+    "addr": "69ac",
+    "segment": 31,
+    "firstLine": 2524,
+    "lastLine": 2911,
+    "len": 4913
+  },
+  "FAttackPlayer": {
+    "file": "battle.c",
+    "addr": "ae06",
+    "segment": 31,
+    "firstLine": 4154,
+    "lastLine": 4174,
+    "len": 244
+  },
+  "FBadFileError": {
+    "file": "file.c",
+    "addr": "524e",
+    "segment": 15,
+    "firstLine": 2430,
+    "lastLine": 2443,
+    "len": 95
+  },
+  "FBogusLong": {
+    "file": "file.c",
+    "addr": "484c",
+    "segment": 15,
+    "firstLine": 2136,
+    "lastLine": 2143,
+    "len": 119
+  },
+  "FBuildObject": {
+    "file": "turn2.c",
+    "addr": "19b2",
+    "segment": 24,
+    "firstLine": 519,
+    "lastLine": 938,
+    "len": 5667
+  },
+  "FCalcFleetBombDamage": {
+    "file": "util.c",
+    "addr": "145c",
+    "segment": 8,
+    "firstLine": 533,
+    "lastLine": 634,
+    "len": 1880
+  },
+  "FCanBuildShdef": {
+    "file": "util.c",
+    "addr": "7b40",
+    "segment": 8,
+    "firstLine": 3114,
+    "lastLine": 3150,
+    "len": 286
+  },
+  "FCanFleetUseStargates": {
+    "file": "util.c",
+    "addr": "75e2",
+    "segment": 8,
+    "firstLine": 2967,
+    "lastLine": 3065,
+    "len": 894
+  },
+  "FCanKillTok": {
+    "file": "battle.c",
+    "addr": "391e",
+    "segment": 31,
+    "firstLine": 1283,
+    "lastLine": 1298,
+    "len": 264
+  },
+  "FCanMerge": {
+    "file": "ship.c",
+    "addr": "2522",
+    "segment": 11,
+    "firstLine": 973,
+    "lastLine": 993,
+    "len": 285
+  },
+  "FCanSplit": {
+    "file": "ship.c",
+    "addr": "245c",
+    "segment": 11,
+    "firstLine": 959,
+    "lastLine": 963,
+    "len": 82
+  },
+  "FCanSplitAll": {
+    "file": "ship.c",
+    "addr": "24ae",
+    "segment": 11,
+    "firstLine": 966,
+    "lastLine": 970,
+    "len": 115
+  },
+  "FCanTerraformLppl": {
+    "file": "planet.c",
+    "addr": "8022",
+    "segment": 10,
+    "firstLine": 3286,
+    "lastLine": 3435,
+    "len": 1808
+  },
+  "FChangeAiShdef": {
+    "file": "aiutil.c",
+    "addr": "08a2",
+    "segment": 19,
+    "firstLine": 511,
+    "lastLine": 557,
+    "len": 558
+  },
+  "FCheckBtlPlan": {
+    "file": "tutor.c",
+    "addr": "760a",
+    "segment": 32,
+    "firstLine": 3324,
+    "lastLine": 3338,
+    "len": 90
+  },
+  "FCheckBuilderPart": {
+    "file": "tutor.c",
+    "addr": "77d8",
+    "segment": 32,
+    "firstLine": 3370,
+    "lastLine": 3414,
+    "len": 396
+  },
+  "FCheckCargo": {
+    "file": "tutor.c",
+    "addr": "7664",
+    "segment": 32,
+    "firstLine": 3341,
+    "lastLine": 3367,
+    "len": 372
+  },
+  "FCheckColonizeWP": {
+    "file": "tutor.c",
+    "addr": "70c0",
+    "segment": 32,
+    "firstLine": 3172,
+    "lastLine": 3195,
+    "len": 236
+  },
+  "FCheckFile": {
+    "file": "file.c",
+    "addr": "4fb2",
+    "segment": 15,
+    "firstLine": 2340,
+    "lastLine": 2400,
+    "len": 437
+  },
+  "FCheckFleetName": {
+    "file": "tutor.c",
+    "addr": "690a",
+    "segment": 32,
+    "firstLine": 2954,
+    "lastLine": 2983,
+    "len": 215
+  },
+  "FCheckFleetWP": {
+    "file": "tutor.c",
+    "addr": "6df4",
+    "segment": 32,
+    "firstLine": 3085,
+    "lastLine": 3127,
+    "len": 402
+  },
+  "FCheckLayingWP": {
+    "file": "tutor.c",
+    "addr": "6ff4",
+    "segment": 32,
+    "firstLine": 3149,
+    "lastLine": 3169,
+    "len": 204
+  },
+  "FCheckLogFile": {
+    "file": "log.c",
+    "addr": "cccc",
+    "segment": 10,
+    "firstLine": 1761,
+    "lastLine": 1821,
+    "len": 297
+  },
+  "FCheckMessages": {
+    "file": "tutor.c",
+    "addr": "6c48",
+    "segment": 32,
+    "firstLine": 3046,
+    "lastLine": 3074,
+    "len": 347
+  },
+  "FCheckPassword": {
+    "file": "utilgen.c",
+    "addr": "58d8",
+    "segment": 9,
+    "firstLine": 2121,
+    "lastLine": 2144,
+    "len": 246
+  },
+  "FCheckPatrolWP": {
+    "file": "tutor.c",
+    "addr": "71ac",
+    "segment": 32,
+    "firstLine": 3198,
+    "lastLine": 3221,
+    "len": 212
+  },
+  "FCheckPlanetRoute": {
+    "file": "tutor.c",
+    "addr": "6f86",
+    "segment": 32,
+    "firstLine": 3131,
+    "lastLine": 3145,
+    "len": 109
+  },
+  "FCheckQueue": {
+    "file": "tutor.c",
+    "addr": "7442",
+    "segment": 32,
+    "firstLine": 3285,
+    "lastLine": 3320,
+    "len": 455
+  },
+  "FCheckQueuedShip": {
+    "file": "build.c",
+    "addr": "027c",
+    "segment": 26,
+    "firstLine": 138,
+    "lastLine": 192,
+    "len": 723
+  },
+  "FCheckResearch": {
+    "file": "tutor.c",
+    "addr": "6da4",
+    "segment": 32,
+    "firstLine": 3077,
+    "lastLine": 3082,
+    "len": 80
+  },
+  "FCheckScanner": {
+    "file": "tutor.c",
+    "addr": "685c",
+    "segment": 32,
+    "firstLine": 2926,
+    "lastLine": 2951,
+    "len": 174
+  },
+  "FCheckSelection": {
+    "file": "tutor.c",
+    "addr": "6af4",
+    "segment": 32,
+    "firstLine": 3011,
+    "lastLine": 3042,
+    "len": 339
+  },
+  "FCheckShipBuilder": {
+    "file": "tutor.c",
+    "addr": "7964",
+    "segment": 32,
+    "firstLine": 3418,
+    "lastLine": 3436,
+    "len": 145
+  },
+  "FCheckSummary": {
+    "file": "tutor.c",
+    "addr": "69e2",
+    "segment": 32,
+    "firstLine": 2986,
+    "lastLine": 3008,
+    "len": 274
+  },
+  "FCheckTemplate": {
+    "file": "tutor.c",
+    "addr": "666e",
+    "segment": 32,
+    "firstLine": 2882,
+    "lastLine": 2911,
+    "len": 319
+  },
+  "FCheckXferWP": {
+    "file": "tutor.c",
+    "addr": "7280",
+    "segment": 32,
+    "firstLine": 3224,
+    "lastLine": 3282,
+    "len": 450
+  },
+  "FCheckZip": {
+    "file": "tutor.c",
+    "addr": "6460",
+    "segment": 32,
+    "firstLine": 2819,
+    "lastLine": 2872,
+    "len": 473
+  },
+  "FColonizeAiFleet": {
+    "file": "aiutil.c",
+    "addr": "0c78",
+    "segment": 19,
+    "firstLine": 635,
+    "lastLine": 654,
+    "len": 227
+  },
+  "FColonizer": {
+    "file": "ship2.c",
+    "addr": "227c",
+    "segment": 17,
+    "firstLine": 871,
+    "lastLine": 883,
+    "len": 166
+  },
+  "FCompressUserString": {
+    "file": "utilgen.c",
+    "addr": "45a0",
+    "segment": 9,
+    "firstLine": 1465,
+    "lastLine": 1515,
+    "len": 328
+  },
+  "FCreateAiShdef": {
+    "file": "aiutil.c",
+    "addr": "012c",
+    "segment": 19,
+    "firstLine": 300,
+    "lastLine": 397,
+    "len": 785
+  },
+  "FCreateAiStarbase": {
+    "file": "aiutil.c",
+    "addr": "7bca",
+    "segment": 19,
+    "firstLine": 3238,
+    "lastLine": 3280,
+    "len": 516
+  },
+  "FCreateFile": {
+    "file": "save.c",
+    "addr": "8e16",
+    "segment": 15,
+    "firstLine": 1246,
+    "lastLine": 1272,
+    "len": 142
+  },
+  "FCreateFonts": {
+    "file": "init.c",
+    "addr": "0ab2",
+    "segment": 1,
+    "firstLine": 226,
+    "lastLine": 289,
+    "len": 702
+  },
+  "FCreateStuff": {
+    "file": "init.c",
+    "addr": "0014",
+    "segment": 1,
+    "firstLine": 29,
+    "lastLine": 220,
+    "len": 2718
+  },
+  "FDamageTok": {
+    "file": "battle.c",
+    "addr": "81d4",
+    "segment": 31,
+    "firstLine": 3043,
+    "lastLine": 3296,
+    "len": 2388
+  },
+  "FDecompressUserString": {
+    "file": "utilgen.c",
+    "addr": "46e8",
+    "segment": 9,
+    "firstLine": 1525,
+    "lastLine": 1581,
+    "len": 407
+  },
+  "FDeleteBattlePlan": {
+    "file": "battle.c",
+    "addr": "1706",
+    "segment": 31,
+    "firstLine": 490,
+    "lastLine": 539,
+    "len": 547
+  },
+  "FDeleteFleet": {
+    "file": "util.c",
+    "addr": "2d44",
+    "segment": 8,
+    "firstLine": 1210,
+    "lastLine": 1298,
+    "len": 712
+  },
+  "FDestIsWP0": {
+    "file": "report.c",
+    "addr": "50b4",
+    "segment": 34,
+    "firstLine": 2130,
+    "lastLine": 2166,
+    "len": 244
+  },
+  "FDoCoolBattle": {
+    "file": "battle.c",
+    "addr": "8bcc",
+    "segment": 31,
+    "firstLine": 3321,
+    "lastLine": 3626,
+    "len": 3403
+  },
+  "FDoesPrimaryTargetTypeExist": {
+    "file": "battle.c",
+    "addr": "56d8",
+    "segment": 31,
+    "firstLine": 1978,
+    "lastLine": 2039,
+    "len": 417
+  },
+  "FDrawTileNC": {
+    "file": "planet.c",
+    "addr": "1086",
+    "segment": 10,
+    "firstLine": 503,
+    "lastLine": 546,
+    "len": 556
+  },
+  "FDumpCargo": {
+    "file": "battle.c",
+    "addr": "234a",
+    "segment": 31,
+    "firstLine": 738,
+    "lastLine": 771,
+    "len": 402
+  },
+  "FDupFleet": {
+    "file": "util.c",
+    "addr": "2332",
+    "segment": 8,
+    "firstLine": 923,
+    "lastLine": 946,
+    "len": 365
+  },
+  "FDupPlanet": {
+    "file": "util.c",
+    "addr": "0032",
+    "segment": 8,
+    "firstLine": 28,
+    "lastLine": 55,
+    "len": 383
+  },
+  "FEnsurePointOnScreen": {
+    "file": "scan.c",
+    "addr": "715c",
+    "segment": 12,
+    "firstLine": 2760,
+    "lastLine": 2795,
+    "len": 283
+  },
+  "FEnumCalcArmadaDest": {
+    "file": "ai.c",
+    "addr": "3286",
+    "segment": 18,
+    "firstLine": 1318,
+    "lastLine": 1350,
+    "len": 383
+  },
+  "FEnumCalcArmadaHumanDest": {
+    "file": "ai.c",
+    "addr": "3406",
+    "segment": 18,
+    "firstLine": 1354,
+    "lastLine": 1389,
+    "len": 423
+  },
+  "FEnumCalcColonistDrop": {
+    "file": "ai.c",
+    "addr": "5fc8",
+    "segment": 18,
+    "firstLine": 2380,
+    "lastLine": 2402,
+    "len": 244
+  },
+  "FEnumCalcEnemyFleets": {
+    "file": "ai.c",
+    "addr": "325c",
+    "segment": 18,
+    "firstLine": 1312,
+    "lastLine": 1314,
+    "len": 42
+  },
+  "FEnumCalcEnemyPlanets": {
+    "file": "ai4.c",
+    "addr": "45a6",
+    "segment": 22,
+    "firstLine": 1729,
+    "lastLine": 1731,
+    "len": 55
+  },
+  "FEnumCalcJettison": {
+    "file": "ship.c",
+    "addr": "4df4",
+    "segment": 11,
+    "firstLine": 1839,
+    "lastLine": 1879,
+    "len": 438
+  },
+  "FEnumCalcMinerDest": {
+    "file": "ai.c",
+    "addr": "5f32",
+    "segment": 18,
+    "firstLine": 2363,
+    "lastLine": 2377,
+    "len": 150
+  },
+  "FEnumDropOffStage1": {
+    "file": "ai4.c",
+    "addr": "3d00",
+    "segment": 22,
+    "firstLine": 1570,
+    "lastLine": 1584,
+    "len": 254
+  },
+  "FEnumDropOffStage2": {
+    "file": "ai4.c",
+    "addr": "3dfe",
+    "segment": 22,
+    "firstLine": 1589,
+    "lastLine": 1603,
+    "len": 257
+  },
+  "FEnumNeedMinerals": {
+    "file": "ai4.c",
+    "addr": "3f5e",
+    "segment": 22,
+    "firstLine": 1625,
+    "lastLine": 1661,
+    "len": 678
+  },
+  "FEnumOurStarbase": {
+    "file": "aiutil.c",
+    "addr": "6110",
+    "segment": 19,
+    "firstLine": 2574,
+    "lastLine": 2576,
+    "len": 65
+  },
+  "FEnumPickUp": {
+    "file": "ai4.c",
+    "addr": "3f00",
+    "segment": 22,
+    "firstLine": 1614,
+    "lastLine": 1620,
+    "len": 94
+  },
+  "FEnumPktAttack": {
+    "file": "ai4.c",
+    "addr": "4204",
+    "segment": 22,
+    "firstLine": 1667,
+    "lastLine": 1725,
+    "len": 930
+  },
+  "FFillProdMinesAndFactories": {
+    "file": "ai4.c",
+    "addr": "2d72",
+    "segment": 22,
+    "firstLine": 1268,
+    "lastLine": 1434,
+    "len": 2621
+  },
+  "FFindBuddyAndJoinUp": {
+    "file": "aiutil.c",
+    "addr": "9d18",
+    "segment": 19,
+    "firstLine": 3922,
+    "lastLine": 3973,
+    "len": 535
+  },
+  "FFindNearestObject": {
+    "file": "util.c",
+    "addr": "4070",
+    "segment": 8,
+    "firstLine": 1689,
+    "lastLine": 1861,
+    "len": 1855
+  },
+  "FFindPlayerMessage": {
+    "file": "msg.c",
+    "addr": "932a",
+    "segment": 7,
+    "firstLine": 1704,
+    "lastLine": 1721,
+    "len": 155
+  },
+  "FFindSomethingAndSelectIt": {
+    "file": "mdi.c",
+    "addr": "2e1c",
+    "segment": 5,
+    "firstLine": 1538,
+    "lastLine": 1567,
+    "len": 349
+  },
+  "FFinishPlrMsgEntry": {
+    "file": "msg.c",
+    "addr": "9bd6",
+    "segment": 7,
+    "firstLine": 1957,
+    "lastLine": 2045,
+    "len": 738
+  },
+  "FFleetCanJumpgate": {
+    "file": "util.c",
+    "addr": "7960",
+    "segment": 8,
+    "firstLine": 3070,
+    "lastLine": 3094,
+    "len": 263
+  },
+  "FFleetHasBombs": {
+    "file": "battle.c",
+    "addr": "1e16",
+    "segment": 31,
+    "firstLine": 632,
+    "lastLine": 648,
+    "len": 172
+  },
+  "FFleetHasTeeth": {
+    "file": "battle.c",
+    "addr": "1fbe",
+    "segment": 31,
+    "firstLine": 669,
+    "lastLine": 679,
+    "len": 180
+  },
+  "FFleetInField": {
+    "file": "aiutil.c",
+    "addr": "1cf6",
+    "segment": 19,
+    "firstLine": 1030,
+    "lastLine": 1041,
+    "len": 167
+  },
+  "FFleetMergeAll": {
+    "file": "util.c",
+    "addr": "34d8",
+    "segment": 8,
+    "firstLine": 1386,
+    "lastLine": 1475,
+    "len": 1320
+  },
+  "FFleetMightHaveTeeth": {
+    "file": "aiutil.c",
+    "addr": "6152",
+    "segment": 19,
+    "firstLine": 2580,
+    "lastLine": 2595,
+    "len": 139
+  },
+  "FFleetSplitAll": {
+    "file": "util.c",
+    "addr": "3a00",
+    "segment": 8,
+    "firstLine": 1479,
+    "lastLine": 1507,
+    "len": 264
+  },
+  "FFuelTanker": {
+    "file": "battle.c",
+    "addr": "20f6",
+    "segment": 31,
+    "firstLine": 694,
+    "lastLine": 696,
+    "len": 51
+  },
+  "FGenerateTurn": {
+    "file": "turn.c",
+    "addr": "0000",
+    "segment": 23,
+    "firstLine": 27,
+    "lastLine": 599,
+    "len": 6042
+  },
+  "FGetAIPart": {
+    "file": "aiutil.c",
+    "addr": "043e",
+    "segment": 19,
+    "firstLine": 403,
+    "lastLine": 438,
+    "len": 283
+  },
+  "FGetBestDefensePart": {
+    "file": "planet.c",
+    "addr": "21f6",
+    "segment": 10,
+    "firstLine": 856,
+    "lastLine": 877,
+    "len": 214
+  },
+  "FGetMouseMove": {
+    "file": "utilgen.c",
+    "addr": "4146",
+    "segment": 9,
+    "firstLine": 1292,
+    "lastLine": 1310,
+    "len": 153
+  },
+  "FGetNMsgbig": {
+    "file": "msg.c",
+    "addr": "8444",
+    "segment": 7,
+    "firstLine": 1175,
+    "lastLine": 1215,
+    "len": 316
+  },
+  "FGetNewGameName": {
+    "file": "create.c",
+    "addr": "7508",
+    "segment": 16,
+    "firstLine": 2353,
+    "lastLine": 2404,
+    "len": 418
+  },
+  "FGetNextObjHere": {
+    "file": "scan.c",
+    "addr": "909c",
+    "segment": 12,
+    "firstLine": 3606,
+    "lastLine": 3653,
+    "len": 489
+  },
+  "FGetPrevLogRt": {
+    "file": "log.c",
+    "addr": "a25e",
+    "segment": 10,
+    "firstLine": 722,
+    "lastLine": 736,
+    "len": 120
+  },
+  "FGetRMouseMove": {
+    "file": "utilgen.c",
+    "addr": "41e0",
+    "segment": 9,
+    "firstLine": 1315,
+    "lastLine": 1333,
+    "len": 153
+  },
+  "FGetSystemColors": {
+    "file": "stars.c",
+    "addr": "08d2",
+    "segment": 4,
+    "firstLine": 462,
+    "lastLine": 542,
+    "len": 732
+  },
+  "FGotoWormholeAiFleet": {
+    "file": "aiutil.c",
+    "addr": "0d5c",
+    "segment": 19,
+    "firstLine": 658,
+    "lastLine": 677,
+    "len": 226
+  },
+  "FHandleChar": {
+    "file": "stars.c",
+    "addr": "15de",
+    "segment": 4,
+    "firstLine": 881,
+    "lastLine": 896,
+    "len": 124
+  },
+  "FHandleKey": {
+    "file": "stars.c",
+    "addr": "165a",
+    "segment": 4,
+    "firstLine": 899,
+    "lastLine": 1077,
+    "len": 1506
+  },
+  "FHandleMeasuringTape": {
+    "file": "scan.c",
+    "addr": "9974",
+    "segment": 12,
+    "firstLine": 3867,
+    "lastLine": 3984,
+    "len": 901
+  },
+  "FHandleWayPointDrag": {
+    "file": "scan.c",
+    "addr": "8176",
+    "segment": 12,
+    "firstLine": 3197,
+    "lastLine": 3439,
+    "len": 2432
+  },
+  "FHullHasBombs": {
+    "file": "battle.c",
+    "addr": "1ec2",
+    "segment": 31,
+    "firstLine": 651,
+    "lastLine": 666,
+    "len": 252
+  },
+  "FHullHasTeeth": {
+    "file": "battle.c",
+    "addr": "2072",
+    "segment": 31,
+    "firstLine": 682,
+    "lastLine": 691,
+    "len": 132
+  },
+  "FIntersectCircleLine": {
+    "file": "utilgen.c",
+    "addr": "53b4",
+    "segment": 9,
+    "firstLine": 1989,
+    "lastLine": 2067,
+    "len": 1147
+  },
+  "FIsAiAttack": {
+    "file": "aiutil.c",
+    "addr": "4a72",
+    "segment": 19,
+    "firstLine": 2045,
+    "lastLine": 2065,
+    "len": 296
+  },
+  "FIsAiTransport": {
+    "file": "aiutil.c",
+    "addr": "4c08",
+    "segment": 19,
+    "firstLine": 2086,
+    "lastLine": 2105,
+    "len": 231
+  },
+  "FIsButtonDown": {
+    "file": "tb.c",
+    "addr": "0c3a",
+    "segment": 14,
+    "firstLine": 430,
+    "lastLine": 477,
+    "len": 361
+  },
+  "FIsPopupHullType": {
+    "file": "popup.c",
+    "addr": "0148",
+    "segment": 25,
+    "firstLine": 78,
+    "lastLine": 91,
+    "len": 119
+  },
+  "FIsTargetOfMdTarget": {
+    "file": "battle.c",
+    "addr": "587a",
+    "segment": 31,
+    "firstLine": 2043,
+    "lastLine": 2073,
+    "len": 273
+  },
+  "FIsTurinDroneAiAttack": {
+    "file": "aiutil.c",
+    "addr": "4b9a",
+    "segment": 19,
+    "firstLine": 2068,
+    "lastLine": 2082,
+    "len": 110
+  },
+  "FLoadGame": {
+    "file": "file.c",
+    "addr": "0810",
+    "segment": 15,
+    "firstLine": 274,
+    "lastLine": 1429,
+    "len": 10742
+  },
+  "FLoadLogFile": {
+    "file": "log.c",
+    "addr": "c7a2",
+    "segment": 10,
+    "firstLine": 1597,
+    "lastLine": 1756,
+    "len": 1322
+  },
+  "FLookupFleet": {
+    "file": "util.c",
+    "addr": "2160",
+    "segment": 8,
+    "firstLine": 851,
+    "lastLine": 916,
+    "len": 466
+  },
+  "FLookupObject": {
+    "file": "util.c",
+    "addr": "24a0",
+    "segment": 8,
+    "firstLine": 950,
+    "lastLine": 959,
+    "len": 90
+  },
+  "FLookupOrbitingXfer": {
+    "file": "util.c",
+    "addr": "24fa",
+    "segment": 8,
+    "firstLine": 963,
+    "lastLine": 1006,
+    "len": 484
+  },
+  "FLookupPart": {
+    "file": "parts.c",
+    "addr": "524e",
+    "segment": 2,
+    "firstLine": 72,
+    "lastLine": 374,
+    "len": 3695
+  },
+  "FLookupPartX": {
+    "file": "parts.c",
+    "addr": "51fe",
+    "segment": 2,
+    "firstLine": 61,
+    "lastLine": 68,
+    "len": 79
+  },
+  "FLookupPlanet": {
+    "file": "util.c",
+    "addr": "04a6",
+    "segment": 8,
+    "firstLine": 152,
+    "lastLine": 222,
+    "len": 672
+  },
+  "FLookupSelPlanet": {
+    "file": "util.c",
+    "addr": "0000",
+    "segment": 8,
+    "firstLine": 17,
+    "lastLine": 22,
+    "len": 49
+  },
+  "FLookupSelShip": {
+    "file": "util.c",
+    "addr": "2032",
+    "segment": 8,
+    "firstLine": 802,
+    "lastLine": 807,
+    "len": 70
+  },
+  "FLookupThing": {
+    "file": "util.c",
+    "addr": "07fe",
+    "segment": 8,
+    "firstLine": 239,
+    "lastLine": 271,
+    "len": 243
+  },
+  "FMarkFile": {
+    "file": "save.c",
+    "addr": "904a",
+    "segment": 15,
+    "firstLine": 1303,
+    "lastLine": 1442,
+    "len": 1073
+  },
+  "FMatchTarget": {
+    "file": "util.c",
+    "addr": "6612",
+    "segment": 8,
+    "firstLine": 2614,
+    "lastLine": 2681,
+    "len": 692
+  },
+  "FMoveAiFleet": {
+    "file": "aiutil.c",
+    "addr": "3d0a",
+    "segment": 19,
+    "firstLine": 1769,
+    "lastLine": 1792,
+    "len": 326
+  },
+  "FMoveToNearestStarbase": {
+    "file": "aiutil.c",
+    "addr": "6f7e",
+    "segment": 19,
+    "firstLine": 2924,
+    "lastLine": 2941,
+    "len": 150
+  },
+  "FNearAWayPoint": {
+    "file": "scan.c",
+    "addr": "8074",
+    "segment": 12,
+    "firstLine": 3165,
+    "lastLine": 3193,
+    "len": 257
+  },
+  "FNewTurnAvail": {
+    "file": "file.c",
+    "addr": "4f22",
+    "segment": 15,
+    "firstLine": 2317,
+    "lastLine": 2337,
+    "len": 144
+  },
+  "FOKMergeDialog": {
+    "file": "tutor.c",
+    "addr": "81da",
+    "segment": 32,
+    "firstLine": 3735,
+    "lastLine": 3754,
+    "len": 205
+  },
+  "FOpenFile": {
+    "file": "file.c",
+    "addr": "4ac2",
+    "segment": 15,
+    "firstLine": 2196,
+    "lastLine": 2314,
+    "len": 1120
+  },
+  "FOpenGame": {
+    "file": "mdi.c",
+    "addr": "58f4",
+    "segment": 5,
+    "firstLine": 2843,
+    "lastLine": 2992,
+    "len": 1203
+  },
+  "FOtherStuffAtScanSel": {
+    "file": "mine.c",
+    "addr": "4d6e",
+    "segment": 6,
+    "firstLine": 1702,
+    "lastLine": 1735,
+    "len": 350
+  },
+  "FPacketDecay": {
+    "file": "turn2.c",
+    "addr": "6e9c",
+    "segment": 24,
+    "firstLine": 2295,
+    "lastLine": 2352,
+    "len": 553
+  },
+  "FPotentISWarFleet": {
+    "file": "ai2.c",
+    "addr": "012e",
+    "segment": 20,
+    "firstLine": 186,
+    "lastLine": 200,
+    "len": 160
+  },
+  "FPotentMacWarFleet": {
+    "file": "ai3.c",
+    "addr": "42ec",
+    "segment": 21,
+    "firstLine": 1656,
+    "lastLine": 1684,
+    "len": 302
+  },
+  "FPotentRobWarFleet": {
+    "file": "ai.c",
+    "addr": "31bc",
+    "segment": 18,
+    "firstLine": 1294,
+    "lastLine": 1308,
+    "len": 160
+  },
+  "FProdIsTerra": {
+    "file": "planet.c",
+    "addr": "7e9a",
+    "segment": 10,
+    "firstLine": 3246,
+    "lastLine": 3252,
+    "len": 187
+  },
+  "FQueueAiDefenses": {
+    "file": "aiutil.c",
+    "addr": "939a",
+    "segment": 19,
+    "firstLine": 3694,
+    "lastLine": 3721,
+    "len": 522
+  },
+  "FQueueAiScanner": {
+    "file": "aiutil.c",
+    "addr": "90d6",
+    "segment": 19,
+    "firstLine": 3655,
+    "lastLine": 3691,
+    "len": 708
+  },
+  "FQueueAiTerraforming": {
+    "file": "aiutil.c",
+    "addr": "8d28",
+    "segment": 19,
+    "firstLine": 3605,
+    "lastLine": 3652,
+    "len": 941
+  },
+  "FQueueColonistDrop": {
+    "file": "turn2.c",
+    "addr": "4faa",
+    "segment": 24,
+    "firstLine": 1612,
+    "lastLine": 1645,
+    "len": 246
+  },
+  "FReadFleet": {
+    "file": "file.c",
+    "addr": "3a4c",
+    "segment": 15,
+    "firstLine": 1663,
+    "lastLine": 1831,
+    "len": 1665
+  },
+  "FReadPlanet": {
+    "file": "file.c",
+    "addr": "3206",
+    "segment": 15,
+    "firstLine": 1435,
+    "lastLine": 1658,
+    "len": 2118
+  },
+  "FReadShDef": {
+    "file": "file.c",
+    "addr": "0006",
+    "segment": 15,
+    "firstLine": 30,
+    "lastLine": 205,
+    "len": 1499
+  },
+  "FRemovePlayerMessage": {
+    "file": "msg.c",
+    "addr": "9278",
+    "segment": 7,
+    "firstLine": 1679,
+    "lastLine": 1701,
+    "len": 178
+  },
+  "FRetargetMiner": {
+    "file": "ai3.c",
+    "addr": "336c",
+    "segment": 21,
+    "firstLine": 1304,
+    "lastLine": 1342,
+    "len": 439
+  },
+  "FRunLogFile": {
+    "file": "log.c",
+    "addr": "a2d6",
+    "segment": 10,
+    "firstLine": 740,
+    "lastLine": 763,
+    "len": 181
+  },
+  "FRunLogRecord": {
+    "file": "log.c",
+    "addr": "a38c",
+    "segment": 10,
+    "firstLine": 784,
+    "lastLine": 1580,
+    "len": 9238
+  },
+  "FSalvageTargetFreighter2": {
+    "file": "aiutil.c",
+    "addr": "395a",
+    "segment": 19,
+    "firstLine": 1693,
+    "lastLine": 1765,
+    "len": 944
+  },
+  "FSaveRace": {
+    "file": "race.c",
+    "addr": "58d4",
+    "segment": 29,
+    "firstLine": 2579,
+    "lastLine": 2633,
+    "len": 483
+  },
+  "FScout": {
+    "file": "ship2.c",
+    "addr": "2322",
+    "segment": 17,
+    "firstLine": 886,
+    "lastLine": 898,
+    "len": 166
+  },
+  "FSelectSz": {
+    "file": "scan.c",
+    "addr": "945a",
+    "segment": 12,
+    "firstLine": 3717,
+    "lastLine": 3803,
+    "len": 818
+  },
+  "FSendPlrMsg": {
+    "file": "msg.c",
+    "addr": "7ee8",
+    "segment": 7,
+    "firstLine": 982,
+    "lastLine": 1000,
+    "len": 152
+  },
+  "FSendPlrMsg2": {
+    "file": "msg.c",
+    "addr": "7eaa",
+    "segment": 7,
+    "firstLine": 976,
+    "lastLine": 978,
+    "len": 61
+  },
+  "FSendPlrMsg2XGen": {
+    "file": "msg.c",
+    "addr": "823a",
+    "segment": 7,
+    "firstLine": 1098,
+    "lastLine": 1160,
+    "len": 471
+  },
+  "FSendPrependedPlrMsg": {
+    "file": "msg.c",
+    "addr": "7f80",
+    "segment": 7,
+    "firstLine": 1004,
+    "lastLine": 1021,
+    "len": 170
+  },
+  "FSerialAndEnvFromSz": {
+    "file": "mdi.c",
+    "addr": "2aec",
+    "segment": 5,
+    "firstLine": 1427,
+    "lastLine": 1534,
+    "len": 816
+  },
+  "FSetUpBatchProcessing": {
+    "file": "stars.c",
+    "addr": "06a4",
+    "segment": 4,
+    "firstLine": 400,
+    "lastLine": 435,
+    "len": 262
+  },
+  "FSetupXferBtns": {
+    "file": "ship.c",
+    "addr": "6bea",
+    "segment": 11,
+    "firstLine": 2598,
+    "lastLine": 2702,
+    "len": 1181
+  },
+  "FShouldPartBeHidden": {
+    "file": "research.c",
+    "addr": "68c4",
+    "segment": 28,
+    "firstLine": 2629,
+    "lastLine": 2703,
+    "len": 401
+  },
+  "FShouldPlanetBuildColonizer": {
+    "file": "aiutil.c",
+    "addr": "9f30",
+    "segment": 19,
+    "firstLine": 3980,
+    "lastLine": 4007,
+    "len": 338
+  },
+  "FShouldWeBuildColonizers": {
+    "file": "aiutil.c",
+    "addr": "476a",
+    "segment": 19,
+    "firstLine": 1965,
+    "lastLine": 2041,
+    "len": 776
+  },
+  "FStargateJump": {
+    "file": "ship2.c",
+    "addr": "0cfe",
+    "segment": 17,
+    "firstLine": 369,
+    "lastLine": 569,
+    "len": 2095
+  },
+  "FStringFitsScreen": {
+    "file": "utilgen.c",
+    "addr": "43aa",
+    "segment": 9,
+    "firstLine": 1363,
+    "lastLine": 1385,
+    "len": 158
+  },
+  "FTrackBtn": {
+    "file": "utilgen.c",
+    "addr": "364a",
+    "segment": 9,
+    "firstLine": 1016,
+    "lastLine": 1065,
+    "len": 621
+  },
+  "FTrackNewGameDlg3": {
+    "file": "create.c",
+    "addr": "a210",
+    "segment": 16,
+    "firstLine": 3539,
+    "lastLine": 3578,
+    "len": 271
+  },
+  "FTrackRaceDlg2": {
+    "file": "race.c",
+    "addr": "2204",
+    "segment": 29,
+    "firstLine": 1075,
+    "lastLine": 1218,
+    "len": 1421
+  },
+  "FTrackRaceDlg3": {
+    "file": "race.c",
+    "addr": "2fb8",
+    "segment": 29,
+    "firstLine": 1457,
+    "lastLine": 1496,
+    "len": 281
+  },
+  "FTrackResearchDlg": {
+    "file": "research.c",
+    "addr": "1a8c",
+    "segment": 28,
+    "firstLine": 617,
+    "lastLine": 690,
+    "len": 706
+  },
+  "FTrackSlot": {
+    "file": "build.c",
+    "addr": "306a",
+    "segment": 26,
+    "firstLine": 1168,
+    "lastLine": 1480,
+    "len": 2631
+  },
+  "FTrackXfer": {
+    "file": "ship.c",
+    "addr": "5a16",
+    "segment": 11,
+    "firstLine": 2211,
+    "lastLine": 2318,
+    "len": 1410
+  },
+  "FTravelThroughMineFields": {
+    "file": "turn.c",
+    "addr": "4f60",
+    "segment": 23,
+    "firstLine": 1755,
+    "lastLine": 2187,
+    "len": 6199
+  },
+  "FTutorTaskDone": {
+    "file": "tutor.c",
+    "addr": "0fbc",
+    "segment": 32,
+    "firstLine": 543,
+    "lastLine": 2816,
+    "len": 21667
+  },
+  "FTutorialEnabledShipBuilder": {
+    "file": "tutor.c",
+    "addr": "79f6",
+    "segment": 32,
+    "firstLine": 3439,
+    "lastLine": 3732,
+    "len": 2020
+  },
+  "FUpgradeAiStarbase": {
+    "file": "aiutil.c",
+    "addr": "882a",
+    "segment": 19,
+    "firstLine": 3480,
+    "lastLine": 3602,
+    "len": 1278
+  },
+  "FValidSerialLong": {
+    "file": "file.c",
+    "addr": "48c4",
+    "segment": 15,
+    "firstLine": 2147,
+    "lastLine": 2177,
+    "len": 332
+  },
+  "FValidSerialNo": {
+    "file": "util.c",
+    "addr": "62f8",
+    "segment": 8,
+    "firstLine": 2562,
+    "lastLine": 2611,
+    "len": 794
+  },
+  "FWasRaceFile": {
+    "file": "mdi.c",
+    "addr": "5da8",
+    "segment": 5,
+    "firstLine": 2996,
+    "lastLine": 3080,
+    "len": 596
+  },
+  "FWriteDataFile": {
+    "file": "save.c",
+    "addr": "5964",
+    "segment": 15,
+    "firstLine": 158,
+    "lastLine": 593,
+    "len": 5865
+  },
+  "FWriteHistFile": {
+    "file": "log.c",
+    "addr": "d29e",
+    "segment": 10,
+    "firstLine": 1982,
+    "lastLine": 2113,
+    "len": 1090
+  },
+  "FWriteLogFile": {
+    "file": "log.c",
+    "addr": "cdf6",
+    "segment": 10,
+    "firstLine": 1824,
+    "lastLine": 1889,
+    "len": 609
+  },
+  "FWriteTutorialMFile": {
+    "file": "log.c",
+    "addr": "d058",
+    "segment": 10,
+    "firstLine": 1893,
+    "lastLine": 1978,
+    "len": 581
+  },
+  "FakeCEProc": {
+    "file": "tb.c",
+    "addr": "1df0",
+    "segment": 14,
+    "firstLine": 1029,
+    "lastLine": 1043,
+    "len": 126
+  },
+  "FakeComboProc": {
+    "file": "tb.c",
+    "addr": "1d72",
+    "segment": 14,
+    "firstLine": 1011,
+    "lastLine": 1025,
+    "len": 126
+  },
+  "FakeEditProc": {
+    "file": "ship.c",
+    "addr": "a700",
+    "segment": 11,
+    "firstLine": 3960,
+    "lastLine": 3972,
+    "len": 110
+  },
+  "FakeListProc": {
+    "file": "build.c",
+    "addr": "6758",
+    "segment": 26,
+    "firstLine": 2518,
+    "lastLine": 2567,
+    "len": 499
+  },
+  "FileError": {
+    "file": "file.c",
+    "addr": "4a10",
+    "segment": 15,
+    "firstLine": 2181,
+    "lastLine": 2185,
+    "len": 79
+  },
+  "FillBattleDD": {
+    "file": "ship.c",
+    "addr": "9a36",
+    "segment": 11,
+    "firstLine": 3720,
+    "lastLine": 3736,
+    "len": 209
+  },
+  "FillBuildDD": {
+    "file": "build.c",
+    "addr": "5e80",
+    "segment": 26,
+    "firstLine": 2283,
+    "lastLine": 2402,
+    "len": 1383
+  },
+  "FillBuildPartsLB": {
+    "file": "build.c",
+    "addr": "63e8",
+    "segment": 26,
+    "firstLine": 2405,
+    "lastLine": 2449,
+    "len": 320
+  },
+  "FillFleetCompLB": {
+    "file": "ship.c",
+    "addr": "9166",
+    "segment": 11,
+    "firstLine": 3500,
+    "lastLine": 3521,
+    "len": 294
+  },
+  "FillOrdersLB": {
+    "file": "ship.c",
+    "addr": "928c",
+    "segment": 11,
+    "firstLine": 3525,
+    "lastLine": 3543,
+    "len": 200
+  },
+  "FillPlanetProdLB": {
+    "file": "planet.c",
+    "addr": "6692",
+    "segment": 10,
+    "firstLine": 2673,
+    "lastLine": 2765,
+    "len": 1080
+  },
+  "FillProdSrcLB": {
+    "file": "produce.c",
+    "addr": "3b00",
+    "segment": 27,
+    "firstLine": 1014,
+    "lastLine": 1041,
+    "len": 401
+  },
+  "FillProductionQueue": {
+    "file": "ai4.c",
+    "addr": "2ce2",
+    "segment": 22,
+    "firstLine": 1247,
+    "lastLine": 1258,
+    "len": 143
+  },
+  "FillShipDD": {
+    "file": "planet.c",
+    "addr": "42a0",
+    "segment": 10,
+    "firstLine": 1690,
+    "lastLine": 1730,
+    "len": 569
+  },
+  "FillZipProdLB": {
+    "file": "produce.c",
+    "addr": "5e58",
+    "segment": 27,
+    "firstLine": 1772,
+    "lastLine": 1804,
+    "len": 412
+  },
+  "FindDlg": {
+    "file": "scan.c",
+    "addr": "9286",
+    "segment": 12,
+    "firstLine": 3658,
+    "lastLine": 3710,
+    "len": 468
+  },
+  "FinishProduction": {
+    "file": "produce.c",
+    "addr": "1090",
+    "segment": 27,
+    "firstLine": 268,
+    "lastLine": 299,
+    "len": 372
+  },
+  "FixPlanetsUnderAttack": {
+    "file": "aiutil.c",
+    "addr": "69e6",
+    "segment": 19,
+    "firstLine": 2789,
+    "lastLine": 2800,
+    "len": 152
+  },
+  "FleetOrdersChangeTarget": {
+    "file": "ship.c",
+    "addr": "cafe",
+    "segment": 11,
+    "firstLine": 4588,
+    "lastLine": 4648,
+    "len": 513
+  },
+  "FleetTransferCargoBalance": {
+    "file": "ship.c",
+    "addr": "ae74",
+    "segment": 11,
+    "firstLine": 4121,
+    "lastLine": 4388,
+    "len": 5132
+  },
+  "FormatSerialAndEnv": {
+    "file": "mdi.c",
+    "addr": "2886",
+    "segment": 5,
+    "firstLine": 1345,
+    "lastLine": 1423,
+    "len": 613
+  },
+  "FrameWndProc": {
+    "file": "mdi.c",
+    "addr": "06d6",
+    "segment": 5,
+    "firstLine": 300,
+    "lastLine": 1029,
+    "len": 5990
+  },
+  "FreeHb": {
+    "file": "memory.c",
+    "addr": "02d8",
+    "segment": 13,
+    "firstLine": 114,
+    "lastLine": 131,
+    "len": 112
+  },
+  "FreeHbr": {
+    "file": "utilgen.c",
+    "addr": "4532",
+    "segment": 9,
+    "firstLine": 1437,
+    "lastLine": 1455,
+    "len": 110
+  },
+  "FreeLp": {
+    "file": "memory.c",
+    "addr": "07a8",
+    "segment": 13,
+    "firstLine": 369,
+    "lastLine": 397,
+    "len": 141
+  },
+  "FreeLpth": {
+    "file": "thing.c",
+    "addr": "0224",
+    "segment": 35,
+    "firstLine": 80,
+    "lastLine": 88,
+    "len": 123
+  },
+  "FreePl": {
+    "file": "memory.c",
+    "addr": "0918",
+    "segment": 13,
+    "firstLine": 431,
+    "lastLine": 437,
+    "len": 65
+  },
+  "FreeStuff": {
+    "file": "stars.c",
+    "addr": "0bae",
+    "segment": 4,
+    "firstLine": 546,
+    "lastLine": 714,
+    "len": 1635
+  },
+  "FuelFleets": {
+    "file": "turn.c",
+    "addr": "2efa",
+    "segment": 23,
+    "firstLine": 1101,
+    "lastLine": 1157,
+    "len": 979
+  },
+  "GenNewGameFromFile": {
+    "file": "create.c",
+    "addr": "4812",
+    "segment": 16,
+    "firstLine": 1285,
+    "lastLine": 1750,
+    "len": 5708
+  },
+  "GenerateWorld": {
+    "file": "create.c",
+    "addr": "0136",
+    "segment": 16,
+    "firstLine": 76,
+    "lastLine": 1248,
+    "len": 17753
+  },
+  "GetASubMenu": {
+    "file": "mdi.c",
+    "addr": "589a",
+    "segment": 5,
+    "firstLine": 2829,
+    "lastLine": 2839,
+    "len": 89
+  },
+  "GetCachedFleetScannerRange": {
+    "file": "util.c",
+    "addr": "4e02",
+    "segment": 8,
+    "firstLine": 2006,
+    "lastLine": 2045,
+    "len": 438
+  },
+  "GetCargoFree": {
+    "file": "ship.c",
+    "addr": "5f98",
+    "segment": 11,
+    "firstLine": 2322,
+    "lastLine": 2331,
+    "len": 108
+  },
+  "GetDiskSerialNumber": {
+    "file": "utilgen.c",
+    "addr": "5fc0",
+    "segment": 9,
+    "firstLine": 2329,
+    "lastLine": 2430,
+    "len": 940
+  },
+  "GetDxDyOrientation": {
+    "file": "scan.c",
+    "addr": "987c",
+    "segment": 12,
+    "firstLine": 3839,
+    "lastLine": 3859,
+    "len": 247
+  },
+  "GetFileSeeds": {
+    "file": "utilgen.c",
+    "addr": "1a4e",
+    "segment": 9,
+    "firstLine": 183,
+    "lastLine": 186,
+    "len": 45
+  },
+  "GetFileStatus": {
+    "file": "file.c",
+    "addr": "4a60",
+    "segment": 15,
+    "firstLine": 2189,
+    "lastLine": 2192,
+    "len": 97
+  },
+  "GetFleetScannerRange": {
+    "file": "util.c",
+    "addr": "4fb8",
+    "segment": 8,
+    "firstLine": 2049,
+    "lastLine": 2086,
+    "len": 261
+  },
+  "GetFuelFree": {
+    "file": "ship.c",
+    "addr": "6004",
+    "segment": 11,
+    "firstLine": 2334,
+    "lastLine": 2337,
+    "len": 47
+  },
+  "GetIniWinRc": {
+    "file": "init.c",
+    "addr": "1020",
+    "segment": 1,
+    "firstLine": 384,
+    "lastLine": 443,
+    "len": 556
+  },
+  "GetMineFieldCounts": {
+    "file": "mine.c",
+    "addr": "05ac",
+    "segment": 6,
+    "firstLine": 211,
+    "lastLine": 226,
+    "len": 173
+  },
+  "GetPlanetScannerRange": {
+    "file": "util.c",
+    "addr": "4c02",
+    "segment": 8,
+    "firstLine": 1958,
+    "lastLine": 2002,
+    "len": 511
+  },
+  "GetProdQCost": {
+    "file": "aiutil.c",
+    "addr": "57c0",
+    "segment": 19,
+    "firstLine": 2321,
+    "lastLine": 2341,
+    "len": 254
+  },
+  "GetProductionCosts": {
+    "file": "produce.c",
+    "addr": "3f20",
+    "segment": 27,
+    "firstLine": 1106,
+    "lastLine": 1368,
+    "len": 4128
+  },
+  "GetRaceGrbit": {
+    "file": "race.c",
+    "addr": "3176",
+    "segment": 29,
+    "firstLine": 1529,
+    "lastLine": 1533,
+    "len": 66
+  },
+  "GetRaceStat": {
+    "file": "race.c",
+    "addr": "30d2",
+    "segment": 29,
+    "firstLine": 1501,
+    "lastLine": 1505,
+    "len": 34
+  },
+  "GetResourcesAvailable": {
+    "file": "aiutil.c",
+    "addr": "56d0",
+    "segment": 19,
+    "firstLine": 2304,
+    "lastLine": 2317,
+    "len": 239
+  },
+  "GetScanFleetOrientation": {
+    "file": "scan.c",
+    "addr": "978c",
+    "segment": 12,
+    "firstLine": 3807,
+    "lastLine": 3835,
+    "len": 239
+  },
+  "GetShdefScannerRange": {
+    "file": "util.c",
+    "addr": "50d0",
+    "segment": 8,
+    "firstLine": 2095,
+    "lastLine": 2252,
+    "len": 1512
+  },
+  "GetTechLevelCost": {
+    "file": "research.c",
+    "addr": "1dba",
+    "segment": 28,
+    "firstLine": 698,
+    "lastLine": 722,
+    "len": 252
+  },
+  "GetTrueHullCost": {
+    "file": "util.c",
+    "addr": "5dba",
+    "segment": 8,
+    "firstLine": 2415,
+    "lastLine": 2421,
+    "len": 84
+  },
+  "GetTruePartCost": {
+    "file": "ship.c",
+    "addr": "cd00",
+    "segment": 11,
+    "firstLine": 4653,
+    "lastLine": 4759,
+    "len": 1425
+  },
+  "GetVCCheck": {
+    "file": "create.c",
+    "addr": "b60c",
+    "segment": 16,
+    "firstLine": 3696,
+    "lastLine": 3700,
+    "len": 56
+  },
+  "GetVCRStats": {
+    "file": "vcr.c",
+    "addr": "193e",
+    "segment": 30,
+    "firstLine": 793,
+    "lastLine": 847,
+    "len": 803
+  },
+  "GetVCVal": {
+    "file": "create.c",
+    "addr": "b710",
+    "segment": 16,
+    "firstLine": 3730,
+    "lastLine": 3782,
+    "len": 303
+  },
+  "GetWindowRc": {
+    "file": "mdi.c",
+    "addr": "79ac",
+    "segment": 5,
+    "firstLine": 3946,
+    "lastLine": 3954,
+    "len": 73
+  },
+  "GetXferLeftRightRcs": {
+    "file": "ship.c",
+    "addr": "6b46",
+    "segment": 11,
+    "firstLine": 2581,
+    "lastLine": 2592,
+    "len": 164
+  },
+  "HandleBasicAiTasks": {
+    "file": "aiutil.c",
+    "addr": "95a4",
+    "segment": 19,
+    "firstLine": 3725,
+    "lastLine": 3784,
+    "len": 819
+  },
+  "HandleFocusState": {
+    "file": "planet.c",
+    "addr": "60e6",
+    "segment": 10,
+    "firstLine": 2470,
+    "lastLine": 2474,
+    "len": 65
+  },
+  "HbrGet": {
+    "file": "utilgen.c",
+    "addr": "4448",
+    "segment": 9,
+    "firstLine": 1395,
+    "lastLine": 1433,
+    "len": 233
+  },
+  "HcrsFromFrameWindowPt": {
+    "file": "mdi.c",
+    "addr": "24b0",
+    "segment": 5,
+    "firstLine": 1227,
+    "lastLine": 1261,
+    "len": 355
+  },
+  "HdibLoadBigResource": {
+    "file": "utilgen.c",
+    "addr": "5220",
+    "segment": 9,
+    "firstLine": 1923,
+    "lastLine": 1959,
+    "len": 239
+  },
+  "HealShips": {
+    "file": "turn2.c",
+    "addr": "444c",
+    "segment": 24,
+    "firstLine": 1370,
+    "lastLine": 1474,
+    "len": 1194
+  },
+  "HfontPrinterCreate": {
+    "file": "utilgen.c",
+    "addr": "6aa6",
+    "segment": 9,
+    "firstLine": 2702,
+    "lastLine": 2726,
+    "len": 202
+  },
+  "HideProgressGauge": {
+    "file": "utilgen.c",
+    "addr": "63b2",
+    "segment": 9,
+    "firstLine": 2451,
+    "lastLine": 2457,
+    "len": 40
+  },
+  "HostModeDialog": {
+    "file": "mdi.c",
+    "addr": "6c16",
+    "segment": 5,
+    "firstLine": 3450,
+    "lastLine": 3673,
+    "len": 2488
+  },
+  "HostOptionsDialog": {
+    "file": "mdi.c",
+    "addr": "75ce",
+    "segment": 5,
+    "firstLine": 3676,
+    "lastLine": 3721,
+    "len": 307
+  },
+  "HostTimerProc": {
+    "file": "mdi.c",
+    "addr": "7716",
+    "segment": 5,
+    "firstLine": 3853,
+    "lastLine": 3941,
+    "len": 661
+  },
+  "HpalBlackReserved": {
+    "file": "utilgen.c",
+    "addr": "4c9c",
+    "segment": 9,
+    "firstLine": 1727,
+    "lastLine": 1748,
+    "len": 195
+  },
+  "HpalFromDib": {
+    "file": "utilgen.c",
+    "addr": "4b50",
+    "segment": 9,
+    "firstLine": 1680,
+    "lastLine": 1723,
+    "len": 331
+  },
+  "HtMineWindow": {
+    "file": "mine.c",
+    "addr": "37ac",
+    "segment": 6,
+    "firstLine": 1106,
+    "lastLine": 1200,
+    "len": 929
+  },
+  "HtMsgBox": {
+    "file": "msg.c",
+    "addr": "7d8c",
+    "segment": 7,
+    "firstLine": 950,
+    "lastLine": 971,
+    "len": 285
+  },
+  "IBestRemoteTerra": {
+    "file": "turn2.c",
+    "addr": "8b70",
+    "segment": 24,
+    "firstLine": 2941,
+    "lastLine": 2959,
+    "len": 331
+  },
+  "IBestTerraform": {
+    "file": "planet.c",
+    "addr": "5dd2",
+    "segment": 10,
+    "firstLine": 2363,
+    "lastLine": 2425,
+    "len": 505
+  },
+  "ICompFleetPoint": {
+    "file": "util.c",
+    "addr": "1f0c",
+    "segment": 8,
+    "firstLine": 764,
+    "lastLine": 778,
+    "len": 149
+  },
+  "ICompFleetPoint2": {
+    "file": "util.c",
+    "addr": "1fa2",
+    "segment": 8,
+    "firstLine": 782,
+    "lastLine": 796,
+    "len": 144
+  },
+  "ICompLong": {
+    "file": "utilgen.c",
+    "addr": "1d74",
+    "segment": 9,
+    "firstLine": 266,
+    "lastLine": 268,
+    "len": 34
+  },
+  "ICompReport": {
+    "file": "report.c",
+    "addr": "5bb8",
+    "segment": 34,
+    "firstLine": 2479,
+    "lastLine": 3115,
+    "len": 6428
+  },
+  "IDropPart": {
+    "file": "build.c",
+    "addr": "5476",
+    "segment": 26,
+    "firstLine": 2096,
+    "lastLine": 2193,
+    "len": 1402
+  },
+  "IEmptyBmpFromGrhst": {
+    "file": "build.c",
+    "addr": "6716",
+    "segment": 26,
+    "firstLine": 2506,
+    "lastLine": 2514,
+    "len": 65
+  },
+  "IFindIdealWarp": {
+    "file": "ship.c",
+    "addr": "a76e",
+    "segment": 11,
+    "firstLine": 3978,
+    "lastLine": 4022,
+    "len": 645
+  },
+  "IMsgNext": {
+    "file": "msg.c",
+    "addr": "7808",
+    "segment": 7,
+    "firstLine": 787,
+    "lastLine": 809,
+    "len": 207
+  },
+  "IMsgPrev": {
+    "file": "msg.c",
+    "addr": "78d8",
+    "segment": 7,
+    "firstLine": 813,
+    "lastLine": 835,
+    "len": 196
+  },
+  "IPlrAlsoCheater": {
+    "file": "stars.c",
+    "addr": "07aa",
+    "segment": 4,
+    "firstLine": 440,
+    "lastLine": 458,
+    "len": 295
+  },
+  "IRaceChecksum": {
+    "file": "race.c",
+    "addr": "5888",
+    "segment": 29,
+    "firstLine": 2561,
+    "lastLine": 2576,
+    "len": 75
+  },
+  "IStargateFromLppl": {
+    "file": "util.c",
+    "addr": "10fa",
+    "segment": 8,
+    "firstLine": 452,
+    "lastLine": 469,
+    "len": 248
+  },
+  "ITechLearnATech": {
+    "file": "battle.c",
+    "addr": "9918",
+    "segment": 31,
+    "firstLine": 3633,
+    "lastLine": 3694,
+    "len": 757
+  },
+  "IValidateWormholePos": {
+    "file": "thing.c",
+    "addr": "064c",
+    "segment": 35,
+    "firstLine": 205,
+    "lastLine": 297,
+    "len": 1168
+  },
+  "IWarpBestForWaypoint": {
+    "file": "scan.c",
+    "addr": "7a18",
+    "segment": 12,
+    "firstLine": 3024,
+    "lastLine": 3160,
+    "len": 1628
+  },
+  "IWarpMAFromLppl": {
+    "file": "planet.c",
+    "addr": "7b10",
+    "segment": 10,
+    "firstLine": 3167,
+    "lastLine": 3206,
+    "len": 489
+  },
+  "IdFindAdjStarbase": {
+    "file": "planet.c",
+    "addr": "474e",
+    "segment": 10,
+    "firstLine": 1826,
+    "lastLine": 1861,
+    "len": 336
+  },
+  "IdGetBestScannerDest": {
+    "file": "ai4.c",
+    "addr": "282a",
+    "segment": 22,
+    "firstLine": 1040,
+    "lastLine": 1196,
+    "len": 918
+  },
+  "IdNearestColonizablePlanet": {
+    "file": "aiutil.c",
+    "addr": "0e3e",
+    "segment": 19,
+    "firstLine": 687,
+    "lastLine": 793,
+    "len": 1191
+  },
+  "IdNearestUnknownPlanet": {
+    "file": "aiutil.c",
+    "addr": "15a4",
+    "segment": 19,
+    "firstLine": 866,
+    "lastLine": 915,
+    "len": 494
+  },
+  "IdRandomPlanetNearby": {
+    "file": "aiutil.c",
+    "addr": "5f54",
+    "segment": 19,
+    "firstLine": 2528,
+    "lastLine": 2561,
+    "len": 363
+  },
+  "IdTargetArmada": {
+    "file": "ai.c",
+    "addr": "288e",
+    "segment": 18,
+    "firstLine": 1119,
+    "lastLine": 1288,
+    "len": 2349
+  },
+  "IdTargetAttack": {
+    "file": "aiutil.c",
+    "addr": "1ffe",
+    "segment": 19,
+    "firstLine": 1181,
+    "lastLine": 1370,
+    "len": 2158
+  },
+  "IdTargetFreighter": {
+    "file": "aiutil.c",
+    "addr": "286c",
+    "segment": 19,
+    "firstLine": 1376,
+    "lastLine": 1688,
+    "len": 4334
+  },
+  "IdTargetMacFreighter": {
+    "file": "ai3.c",
+    "addr": "3524",
+    "segment": 21,
+    "firstLine": 1346,
+    "lastLine": 1534,
+    "len": 2325
+  },
+  "IdTargetScout": {
+    "file": "aiutil.c",
+    "addr": "61de",
+    "segment": 19,
+    "firstLine": 2599,
+    "lastLine": 2754,
+    "len": 1719
+  },
+  "IdmGetMessageN": {
+    "file": "msg.c",
+    "addr": "8412",
+    "segment": 7,
+    "firstLine": 1164,
+    "lastLine": 1171,
+    "len": 50
+  },
+  "IdmGiveTraderPart": {
+    "file": "thing.c",
+    "addr": "1a96",
+    "segment": 35,
+    "firstLine": 684,
+    "lastLine": 738,
+    "len": 265
+  },
+  "IdplFindClosestStarbase": {
+    "file": "aiutil.c",
+    "addr": "6e04",
+    "segment": 19,
+    "firstLine": 2885,
+    "lastLine": 2920,
+    "len": 377
+  },
+  "IflFromLpfl": {
+    "file": "util.c",
+    "addr": "2ce8",
+    "segment": 8,
+    "firstLine": 1199,
+    "lastLine": 1207,
+    "len": 92
+  },
+  "IncreaseAIMinefieldSizes": {
+    "file": "aiutil.c",
+    "addr": "9c66",
+    "segment": 19,
+    "firstLine": 3901,
+    "lastLine": 3914,
+    "len": 178
+  },
+  "InitBattlePlan": {
+    "file": "create.c",
+    "addr": "00c0",
+    "segment": 16,
+    "firstLine": 67,
+    "lastLine": 73,
+    "len": 118
+  },
+  "InitBtnTrack": {
+    "file": "utilgen.c",
+    "addr": "354c",
+    "segment": 9,
+    "firstLine": 997,
+    "lastLine": 1012,
+    "len": 254
+  },
+  "InitFromHuldef": {
+    "file": "battle.c",
+    "addr": "3cba",
+    "segment": 31,
+    "firstLine": 1368,
+    "lastLine": 1417,
+    "len": 430
+  },
+  "InitInstance": {
+    "file": "init.c",
+    "addr": "0d70",
+    "segment": 1,
+    "firstLine": 292,
+    "lastLine": 341,
+    "len": 314
+  },
+  "InitMDIApp": {
+    "file": "mdi.c",
+    "addr": "0000",
+    "segment": 5,
+    "firstLine": 88,
+    "lastLine": 215,
+    "len": 907
+  },
+  "InitNewGame3": {
+    "file": "create.c",
+    "addr": "74f8",
+    "segment": 16,
+    "firstLine": 2348,
+    "lastLine": 2349,
+    "len": 15
+  },
+  "InitNewGamePlr": {
+    "file": "create.c",
+    "addr": "6e44",
+    "segment": 16,
+    "firstLine": 2199,
+    "lastLine": 2344,
+    "len": 1715
+  },
+  "InitProduction": {
+    "file": "produce.c",
+    "addr": "015e",
+    "segment": 27,
+    "firstLine": 83,
+    "lastLine": 265,
+    "len": 3889
+  },
+  "InitRandomPlanetList": {
+    "file": "aiutil.c",
+    "addr": "a082",
+    "segment": 19,
+    "firstLine": 4017,
+    "lastLine": 4040,
+    "len": 321
+  },
+  "InitScoreDlg": {
+    "file": "report.c",
+    "addr": "13b6",
+    "segment": 34,
+    "firstLine": 716,
+    "lastLine": 776,
+    "len": 728
+  },
+  "InitTiles": {
+    "file": "init.c",
+    "addr": "0eaa",
+    "segment": 1,
+    "firstLine": 345,
+    "lastLine": 381,
+    "len": 373
+  },
+  "InitializeBoard": {
+    "file": "battle.c",
+    "addr": "45b4",
+    "segment": 31,
+    "firstLine": 1632,
+    "lastLine": 1763,
+    "len": 1780
+  },
+  "InitializeMenu": {
+    "file": "mdi.c",
+    "addr": "5376",
+    "segment": 5,
+    "firstLine": 2690,
+    "lastLine": 2766,
+    "len": 838
+  },
+  "InitializeProductionDlg": {
+    "file": "produce.c",
+    "addr": "3430",
+    "segment": 27,
+    "firstLine": 876,
+    "lastLine": 899,
+    "len": 428
+  },
+  "IntToRoman": {
+    "file": "utilgen.c",
+    "addr": "5830",
+    "segment": 9,
+    "firstLine": 2074,
+    "lastLine": 2106,
+    "len": 167
+  },
+  "InvalidateAdvPtsRect": {
+    "file": "race.c",
+    "addr": "54d4",
+    "segment": 29,
+    "firstLine": 2459,
+    "lastLine": 2492,
+    "len": 242
+  },
+  "InvalidateMineralBars": {
+    "file": "mine.c",
+    "addr": "040a",
+    "segment": 6,
+    "firstLine": 166,
+    "lastLine": 208,
+    "len": 417
+  },
+  "InvalidateReport": {
+    "file": "report.c",
+    "addr": "7af6",
+    "segment": 34,
+    "firstLine": 3278,
+    "lastLine": 3341,
+    "len": 480
+  },
+  "InvertPaneBorder": {
+    "file": "mdi.c",
+    "addr": "1e3c",
+    "segment": 5,
+    "firstLine": 1033,
+    "lastLine": 1221,
+    "len": 1651
+  },
+  "IpctCanTerraformLppl": {
+    "file": "planet.c",
+    "addr": "7f56",
+    "segment": 10,
+    "firstLine": 3256,
+    "lastLine": 3276,
+    "len": 203
+  },
+  "IrcRaceDlgHitTest": {
+    "file": "race.c",
+    "addr": "2164",
+    "segment": 29,
+    "firstLine": 1049,
+    "lastLine": 1071,
+    "len": 159
+  },
+  "IroEnsureAi": {
+    "file": "aiutil.c",
+    "addr": "425a",
+    "segment": 19,
+    "firstLine": 1856,
+    "lastLine": 1915,
+    "len": 879
+  },
+  "IshFindSimilarDesign": {
+    "file": "util.c",
+    "addr": "7c5e",
+    "segment": 8,
+    "firstLine": 3158,
+    "lastLine": 3185,
+    "len": 485
+  },
+  "IshdefAiSBLatest": {
+    "file": "aiutil.c",
+    "addr": "84be",
+    "segment": 19,
+    "firstLine": 3399,
+    "lastLine": 3414,
+    "len": 101
+  },
+  "IshdefAiSBLatestOF": {
+    "file": "aiutil.c",
+    "addr": "8458",
+    "segment": 19,
+    "firstLine": 3391,
+    "lastLine": 3396,
+    "len": 102
+  },
+  "IshdefPrimaryFromLpfl": {
+    "file": "util.c",
+    "addr": "3e1c",
+    "segment": 8,
+    "firstLine": 1611,
+    "lastLine": 1638,
+    "len": 228
+  },
+  "ItbFromPpt": {
+    "file": "tb.c",
+    "addr": "0b12",
+    "segment": 14,
+    "firstLine": 380,
+    "lastLine": 401,
+    "len": 159
+  },
+  "KeepFleetsMoving": {
+    "file": "aiutil.c",
+    "addr": "45ca",
+    "segment": 19,
+    "firstLine": 1921,
+    "lastLine": 1961,
+    "len": 416
+  },
+  "KillQueuedMassPackets": {
+    "file": "build.c",
+    "addr": "6a52",
+    "segment": 26,
+    "firstLine": 2596,
+    "lastLine": 2632,
+    "len": 471
+  },
+  "KillQueuedShips": {
+    "file": "build.c",
+    "addr": "6c2a",
+    "segment": 26,
+    "firstLine": 2636,
+    "lastLine": 2673,
+    "len": 499
+  },
+  "KillShips": {
+    "file": "battle.c",
+    "addr": "7cde",
+    "segment": 31,
+    "firstLine": 2916,
+    "lastLine": 2973,
+    "len": 521
+  },
+  "KillUsedWaypoints": {
+    "file": "ship2.c",
+    "addr": "189a",
+    "segment": 17,
+    "firstLine": 645,
+    "lastLine": 743,
+    "len": 1175
+  },
+  "LCalcFuelGainFromRamScoops": {
+    "file": "util.c",
+    "addr": "56b8",
+    "segment": 8,
+    "firstLine": 2258,
+    "lastLine": 2304,
+    "len": 494
+  },
+  "LComputePower": {
+    "file": "util.c",
+    "addr": "0b32",
+    "segment": 8,
+    "firstLine": 337,
+    "lastLine": 402,
+    "len": 795
+  },
+  "LDistance2": {
+    "file": "utilgen.c",
+    "addr": "685c",
+    "segment": 9,
+    "firstLine": 2627,
+    "lastLine": 2632,
+    "len": 94
+  },
+  "LDrawGauge": {
+    "file": "utilgen.c",
+    "addr": "31a2",
+    "segment": 9,
+    "firstLine": 910,
+    "lastLine": 950,
+    "len": 455
+  },
+  "LFetchScoreXVal": {
+    "file": "report.c",
+    "addr": "2f94",
+    "segment": 34,
+    "firstLine": 1333,
+    "lastLine": 1359,
+    "len": 202
+  },
+  "LFuelUseToWaypoint": {
+    "file": "ship.c",
+    "addr": "a9f4",
+    "segment": 11,
+    "firstLine": 4026,
+    "lastLine": 4117,
+    "len": 1151
+  },
+  "LGetFleetStat": {
+    "file": "ship.c",
+    "addr": "40f2",
+    "segment": 11,
+    "firstLine": 1568,
+    "lastLine": 1585,
+    "len": 191
+  },
+  "LGetNextFileXor": {
+    "file": "utilgen.c",
+    "addr": "1b54",
+    "segment": 9,
+    "firstLine": 216,
+    "lastLine": 235,
+    "len": 367
+  },
+  "LInnateRaceHabitability": {
+    "file": "race.c",
+    "addr": "4c6e",
+    "segment": 29,
+    "firstLine": 2265,
+    "lastLine": 2455,
+    "len": 2150
+  },
+  "LSaltFromSz": {
+    "file": "utilgen.c",
+    "addr": "59ce",
+    "segment": 9,
+    "firstLine": 2148,
+    "lastLine": 2168,
+    "len": 163
+  },
+  "LdpFromItokDv": {
+    "file": "vcr.c",
+    "addr": "07a8",
+    "segment": 30,
+    "firstLine": 355,
+    "lastLine": 379,
+    "len": 304
+  },
+  "LinkFleets": {
+    "file": "util.c",
+    "addr": "1bb4",
+    "segment": 8,
+    "firstLine": 675,
+    "lastLine": 760,
+    "len": 856
+  },
+  "LogChangeBtlplan": {
+    "file": "log.c",
+    "addr": "93d0",
+    "segment": 10,
+    "firstLine": 360,
+    "lastLine": 367,
+    "len": 80
+  },
+  "LogChangeFleet": {
+    "file": "log.c",
+    "addr": "8ebe",
+    "segment": 10,
+    "firstLine": 149,
+    "lastLine": 342,
+    "len": 1154
+  },
+  "LogChangeName": {
+    "file": "log.c",
+    "addr": "8d5a",
+    "segment": 10,
+    "firstLine": 101,
+    "lastLine": 146,
+    "len": 356
+  },
+  "LogChangePlanet": {
+    "file": "log.c",
+    "addr": "9420",
+    "segment": 10,
+    "firstLine": 370,
+    "lastLine": 459,
+    "len": 1255
+  },
+  "LogChangeRelations": {
+    "file": "log.c",
+    "addr": "9340",
+    "segment": 10,
+    "firstLine": 345,
+    "lastLine": 357,
+    "len": 144
+  },
+  "LogChangeShDef": {
+    "file": "log.c",
+    "addr": "8c28",
+    "segment": 10,
+    "firstLine": 70,
+    "lastLine": 98,
+    "len": 305
+  },
+  "LogChangeThing": {
+    "file": "log.c",
+    "addr": "9908",
+    "segment": 10,
+    "firstLine": 463,
+    "lastLine": 496,
+    "len": 238
+  },
+  "LogMakeValidXfer": {
+    "file": "log.c",
+    "addr": "99f6",
+    "segment": 10,
+    "firstLine": 500,
+    "lastLine": 624,
+    "len": 1456
+  },
+  "LogMakeValidXferf": {
+    "file": "log.c",
+    "addr": "9fa6",
+    "segment": 10,
+    "firstLine": 627,
+    "lastLine": 662,
+    "len": 353
+  },
+  "LogMergeFleet": {
+    "file": "log.c",
+    "addr": "8b6c",
+    "segment": 10,
+    "firstLine": 39,
+    "lastLine": 67,
+    "len": 187
+  },
+  "LogSplitFleet": {
+    "file": "log.c",
+    "addr": "8b0e",
+    "segment": 10,
+    "firstLine": 28,
+    "lastLine": 36,
+    "len": 94
+  },
+  "LogicalToScan": {
+    "file": "scan.c",
+    "addr": "744e",
+    "segment": 12,
+    "firstLine": 2870,
+    "lastLine": 2874,
+    "len": 66
+  },
+  "LongFromSerialCh": {
+    "file": "util.c",
+    "addr": "6280",
+    "segment": 8,
+    "firstLine": 2546,
+    "lastLine": 2558,
+    "len": 120
+  },
+  "LookupBestPlanetaryScanner": {
+    "file": "parts.c",
+    "addr": "60be",
+    "segment": 2,
+    "firstLine": 378,
+    "lastLine": 389,
+    "len": 137
+  },
+  "LpAlloc": {
+    "file": "memory.c",
+    "addr": "03b2",
+    "segment": 13,
+    "firstLine": 148,
+    "lastLine": 227,
+    "len": 474
+  },
+  "LpReAlloc": {
+    "file": "memory.c",
+    "addr": "0660",
+    "segment": 13,
+    "firstLine": 291,
+    "lastLine": 365,
+    "len": 328
+  },
+  "LpengineFromId": {
+    "file": "parts.c",
+    "addr": "5168",
+    "segment": 2,
+    "firstLine": 32,
+    "lastLine": 35,
+    "len": 33
+  },
+  "LpflFindClosestEnum": {
+    "file": "aiutil.c",
+    "addr": "5bae",
+    "segment": 19,
+    "firstLine": 2425,
+    "lastLine": 2453,
+    "len": 294
+  },
+  "LpflFromId": {
+    "file": "util.c",
+    "addr": "2078",
+    "segment": 8,
+    "firstLine": 810,
+    "lastLine": 847,
+    "len": 232
+  },
+  "LpflNew": {
+    "file": "util.c",
+    "addr": "300c",
+    "segment": 8,
+    "firstLine": 1304,
+    "lastLine": 1357,
+    "len": 869
+  },
+  "LpflNewSplit": {
+    "file": "util.c",
+    "addr": "3372",
+    "segment": 8,
+    "firstLine": 1360,
+    "lastLine": 1383,
+    "len": 358
+  },
+  "LphbAlloc": {
+    "file": "memory.c",
+    "addr": "0000",
+    "segment": 13,
+    "firstLine": 24,
+    "lastLine": 52,
+    "len": 264
+  },
+  "LphbFromLpHt": {
+    "file": "memory.c",
+    "addr": "058c",
+    "segment": 13,
+    "firstLine": 260,
+    "lastLine": 288,
+    "len": 211
+  },
+  "LphbReAlloc": {
+    "file": "memory.c",
+    "addr": "0108",
+    "segment": 13,
+    "firstLine": 56,
+    "lastLine": 109,
+    "len": 464
+  },
+  "LphuldefFromId": {
+    "file": "parts.c",
+    "addr": "512c",
+    "segment": 2,
+    "firstLine": 24,
+    "lastLine": 29,
+    "len": 60
+  },
+  "LphuldefSBFromId": {
+    "file": "parts.c",
+    "addr": "510a",
+    "segment": 2,
+    "firstLine": 16,
+    "lastLine": 21,
+    "len": 33
+  },
+  "LpplAlloc": {
+    "file": "memory.c",
+    "addr": "088c",
+    "segment": 13,
+    "firstLine": 413,
+    "lastLine": 426,
+    "len": 140
+  },
+  "LpplFindBestEnum": {
+    "file": "aiutil.c",
+    "addr": "5e06",
+    "segment": 19,
+    "firstLine": 2489,
+    "lastLine": 2522,
+    "len": 334
+  },
+  "LpplFindClosestEnum": {
+    "file": "aiutil.c",
+    "addr": "5cd4",
+    "segment": 19,
+    "firstLine": 2457,
+    "lastLine": 2485,
+    "len": 306
+  },
+  "LpplFromId": {
+    "file": "util.c",
+    "addr": "021e",
+    "segment": 8,
+    "firstLine": 74,
+    "lastLine": 110,
+    "len": 216
+  },
+  "LpplReAlloc": {
+    "file": "memory.c",
+    "addr": "0836",
+    "segment": 13,
+    "firstLine": 401,
+    "lastLine": 408,
+    "len": 85
+  },
+  "LpplanetaryFromId": {
+    "file": "parts.c",
+    "addr": "51dc",
+    "segment": 2,
+    "firstLine": 54,
+    "lastLine": 57,
+    "len": 33
+  },
+  "LpplrComp": {
+    "file": "create.c",
+    "addr": "b570",
+    "segment": 16,
+    "firstLine": 3680,
+    "lastLine": 3682,
+    "len": 55
+  },
+  "LpscannerFromId": {
+    "file": "parts.c",
+    "addr": "518a",
+    "segment": 2,
+    "firstLine": 38,
+    "lastLine": 41,
+    "len": 33
+  },
+  "LpshdefFromTok": {
+    "file": "battle.c",
+    "addr": "388e",
+    "segment": 31,
+    "firstLine": 1275,
+    "lastLine": 1280,
+    "len": 143
+  },
+  "LpshdefSBT": {
+    "file": "parts.c",
+    "addr": "51c4",
+    "segment": 2,
+    "firstLine": 49,
+    "lastLine": 51,
+    "len": 23
+  },
+  "LpshdefT": {
+    "file": "parts.c",
+    "addr": "51ac",
+    "segment": 2,
+    "firstLine": 44,
+    "lastLine": 46,
+    "len": 23
+  },
+  "LpthFromId": {
+    "file": "util.c",
+    "addr": "01b2",
+    "segment": 8,
+    "firstLine": 60,
+    "lastLine": 69,
+    "len": 108
+  },
+  "LpthNew": {
+    "file": "thing.c",
+    "addr": "0000",
+    "segment": 35,
+    "firstLine": 18,
+    "lastLine": 76,
+    "len": 547
+  },
+  "LpthWormFind": {
+    "file": "aiutil.c",
+    "addr": "12e6",
+    "segment": 19,
+    "firstLine": 797,
+    "lastLine": 844,
+    "len": 503
+  },
+  "MakeNewName": {
+    "file": "build.c",
+    "addr": "694c",
+    "segment": 26,
+    "firstLine": 2572,
+    "lastLine": 2592,
+    "len": 261
+  },
+  "MarkFleet": {
+    "file": "save.c",
+    "addr": "885e",
+    "segment": 15,
+    "firstLine": 1109,
+    "lastLine": 1128,
+    "len": 345
+  },
+  "MarkPlanet": {
+    "file": "save.c",
+    "addr": "8adc",
+    "segment": 15,
+    "firstLine": 1168,
+    "lastLine": 1205,
+    "len": 545
+  },
+  "MarkPlanetsPlayerLost": {
+    "file": "msg.c",
+    "addr": "93c6",
+    "segment": 7,
+    "firstLine": 1724,
+    "lastLine": 1792,
+    "len": 573
+  },
+  "MarkPlanetsUnderAttack": {
+    "file": "aiutil.c",
+    "addr": "6896",
+    "segment": 19,
+    "firstLine": 2759,
+    "lastLine": 2786,
+    "len": 335
+  },
+  "MarkPlayersThatSentMsgs": {
+    "file": "msg.c",
+    "addr": "9604",
+    "segment": 7,
+    "firstLine": 1795,
+    "lastLine": 1812,
+    "len": 253
+  },
+  "MarkTechsSeen": {
+    "file": "ship2.c",
+    "addr": "36b6",
+    "segment": 17,
+    "firstLine": 1425,
+    "lastLine": 1503,
+    "len": 801
+  },
+  "MdCalcStargateDamage": {
+    "file": "ship2.c",
+    "addr": "152e",
+    "segment": 17,
+    "firstLine": 578,
+    "lastLine": 641,
+    "len": 875
+  },
+  "Merge2Fleets": {
+    "file": "ship.c",
+    "addr": "c9f6",
+    "segment": 11,
+    "firstLine": 4551,
+    "lastLine": 4581,
+    "len": 263
+  },
+  "MergeAllShdefs": {
+    "file": "aiutil.c",
+    "addr": "58be",
+    "segment": 19,
+    "firstLine": 2347,
+    "lastLine": 2421,
+    "len": 751
+  },
+  "MergeFleetsDlg": {
+    "file": "ship2.c",
+    "addr": "3376",
+    "segment": 17,
+    "firstLine": 1351,
+    "lastLine": 1422,
+    "len": 831
+  },
+  "MessageWndProc": {
+    "file": "msg.c",
+    "addr": "5c92",
+    "segment": 7,
+    "firstLine": 53,
+    "lastLine": 627,
+    "len": 5510
+  },
+  "MeteorStrike": {
+    "file": "turn2.c",
+    "addr": "560e",
+    "segment": 24,
+    "firstLine": 1771,
+    "lastLine": 1865,
+    "len": 1246
+  },
+  "MineClick": {
+    "file": "mine.c",
+    "addr": "3b4e",
+    "segment": 6,
+    "firstLine": 1206,
+    "lastLine": 1556,
+    "len": 3213
+  },
+  "MineMinerals": {
+    "file": "turn2.c",
+    "addr": "55a4",
+    "segment": 24,
+    "firstLine": 1757,
+    "lastLine": 1766,
+    "len": 106
+  },
+  "MineWndProc": {
+    "file": "mine.c",
+    "addr": "0000",
+    "segment": 6,
+    "firstLine": 47,
+    "lastLine": 162,
+    "len": 1033
+  },
+  "MoveFleets": {
+    "file": "turn.c",
+    "addr": "32ce",
+    "segment": 23,
+    "firstLine": 1165,
+    "lastLine": 1738,
+    "len": 7277
+  },
+  "MoveThings": {
+    "file": "turn.c",
+    "addr": "18f4",
+    "segment": 23,
+    "firstLine": 645,
+    "lastLine": 1092,
+    "len": 5637
+  },
+  "MoveToNearestPlanetOrEnemy": {
+    "file": "aiutil.c",
+    "addr": "7014",
+    "segment": 19,
+    "firstLine": 2945,
+    "lastLine": 2994,
+    "len": 526
+  },
+  "MsgDlg": {
+    "file": "msg.c",
+    "addr": "8f68",
+    "segment": 7,
+    "firstLine": 1575,
+    "lastLine": 1660,
+    "len": 696
+  },
+  "MysteryTrader": {
+    "file": "turn2.c",
+    "addr": "5efa",
+    "segment": 24,
+    "firstLine": 1965,
+    "lastLine": 2063,
+    "len": 861
+  },
+  "NewGameDlg": {
+    "file": "create.c",
+    "addr": "7e92",
+    "segment": 16,
+    "firstLine": 2614,
+    "lastLine": 2807,
+    "len": 2367
+  },
+  "NewGameDlg2": {
+    "file": "create.c",
+    "addr": "87d2",
+    "segment": 16,
+    "firstLine": 2811,
+    "lastLine": 3193,
+    "len": 3460
+  },
+  "NewGameDlg3": {
+    "file": "create.c",
+    "addr": "99f4",
+    "segment": 16,
+    "firstLine": 3303,
+    "lastLine": 3403,
+    "len": 856
+  },
+  "NewGameWizard": {
+    "file": "create.c",
+    "addr": "6022",
+    "segment": 16,
+    "firstLine": 1815,
+    "lastLine": 2195,
+    "len": 3618
+  },
+  "NewPasswordDlg": {
+    "file": "utilgen.c",
+    "addr": "5cba",
+    "segment": 9,
+    "firstLine": 2239,
+    "lastLine": 2316,
+    "len": 773
+  },
+  "NewPlanNameDlg": {
+    "file": "battle.c",
+    "addr": "04ce",
+    "segment": 31,
+    "firstLine": 164,
+    "lastLine": 209,
+    "len": 388
+  },
+  "NoAutoTrackFleet": {
+    "file": "ship2.c",
+    "addr": "1d32",
+    "segment": 17,
+    "firstLine": 747,
+    "lastLine": 769,
+    "len": 288
+  },
+  "NthValidEnemyShdef": {
+    "file": "build.c",
+    "addr": "5cf4",
+    "segment": 26,
+    "firstLine": 2258,
+    "lastLine": 2280,
+    "len": 395
+  },
+  "NthValidShdef": {
+    "file": "build.c",
+    "addr": "5c06",
+    "segment": 26,
+    "firstLine": 2237,
+    "lastLine": 2255,
+    "len": 238
+  },
+  "NybbleFromCh": {
+    "file": "utilgen.c",
+    "addr": "4880",
+    "segment": 9,
+    "firstLine": 1592,
+    "lastLine": 1612,
+    "len": 361
+  },
+  "OffsetRc": {
+    "file": "utilgen.c",
+    "addr": "2f3e",
+    "segment": 9,
+    "firstLine": 839,
+    "lastLine": 844,
+    "len": 50
+  },
+  "OrderInfoDlg": {
+    "file": "stars.c",
+    "addr": "151e",
+    "segment": 4,
+    "firstLine": 850,
+    "lastLine": 877,
+    "len": 191
+  },
+  "OutputFileString": {
+    "file": "utilgen.c",
+    "addr": "1f64",
+    "segment": 9,
+    "firstLine": 345,
+    "lastLine": 362,
+    "len": 149
+  },
+  "OutputSz": {
+    "file": "util.c",
+    "addr": "7fe6",
+    "segment": 8,
+    "firstLine": 3229,
+    "lastLine": 3247,
+    "len": 220
+  },
+  "PackageUpMsg": {
+    "file": "msg.c",
+    "addr": "802a",
+    "segment": 7,
+    "firstLine": 1025,
+    "lastLine": 1094,
+    "len": 527
+  },
+  "PaletteSize": {
+    "file": "utilgen.c",
+    "addr": "4d60",
+    "segment": 9,
+    "firstLine": 1752,
+    "lastLine": 1763,
+    "len": 88
+  },
+  "PanicDlg": {
+    "file": "tutor.c",
+    "addr": "026a",
+    "segment": 32,
+    "firstLine": 95,
+    "lastLine": 132,
+    "len": 266
+  },
+  "PasswordDlg": {
+    "file": "utilgen.c",
+    "addr": "5a72",
+    "segment": 9,
+    "firstLine": 2174,
+    "lastLine": 2235,
+    "len": 583
+  },
+  "PctCloakFromHuldef": {
+    "file": "planet.c",
+    "addr": "88c0",
+    "segment": 10,
+    "firstLine": 3473,
+    "lastLine": 3544,
+    "len": 589
+  },
+  "PctCloakFromLpfl": {
+    "file": "ship2.c",
+    "addr": "2d5e",
+    "segment": 17,
+    "firstLine": 1168,
+    "lastLine": 1271,
+    "len": 1042
+  },
+  "PctJammerFromHul": {
+    "file": "build.c",
+    "addr": "42e6",
+    "segment": 26,
+    "firstLine": 1680,
+    "lastLine": 1731,
+    "len": 567
+  },
+  "PctPlanetCapacity": {
+    "file": "planet.c",
+    "addr": "6aca",
+    "segment": 10,
+    "firstLine": 2770,
+    "lastLine": 2782,
+    "len": 189
+  },
+  "PctPlanetDesirability": {
+    "file": "planet.c",
+    "addr": "6e1e",
+    "segment": 10,
+    "firstLine": 2827,
+    "lastLine": 2886,
+    "len": 631
+  },
+  "PctPlanetOptValue": {
+    "file": "planet.c",
+    "addr": "6b88",
+    "segment": 10,
+    "firstLine": 2787,
+    "lastLine": 2823,
+    "len": 662
+  },
+  "PctTerraFromLpfl": {
+    "file": "ship2.c",
+    "addr": "275c",
+    "segment": 17,
+    "firstLine": 994,
+    "lastLine": 1020,
+    "len": 298
+  },
+  "PctTrueMaxGrowth": {
+    "file": "race.c",
+    "addr": "65d4",
+    "segment": 29,
+    "firstLine": 2894,
+    "lastLine": 2899,
+    "len": 88
+  },
+  "PctWormholeMoves": {
+    "file": "thing.c",
+    "addr": "0adc",
+    "segment": 35,
+    "firstLine": 302,
+    "lastLine": 315,
+    "len": 93
+  },
+  "PickANameAndBmp": {
+    "file": "aiutil.c",
+    "addr": "055a",
+    "segment": 19,
+    "firstLine": 442,
+    "lastLine": 508,
+    "len": 840
+  },
+  "PlanetClick": {
+    "file": "planet.c",
+    "addr": "489e",
+    "segment": 10,
+    "firstLine": 1865,
+    "lastLine": 2039,
+    "len": 2237
+  },
+  "PlanetWndProc": {
+    "file": "planet.c",
+    "addr": "0000",
+    "segment": 10,
+    "firstLine": 63,
+    "lastLine": 400,
+    "len": 3349
+  },
+  "PlanetaryClimateChange": {
+    "file": "turn2.c",
+    "addr": "5c54",
+    "segment": 24,
+    "firstLine": 1896,
+    "lastLine": 1937,
+    "len": 440
+  },
+  "PopRandom": {
+    "file": "utilgen.c",
+    "addr": "14a2",
+    "segment": 9,
+    "firstLine": 39,
+    "lastLine": 45,
+    "len": 72
+  },
+  "Popup": {
+    "file": "popup.c",
+    "addr": "0c7c",
+    "segment": 25,
+    "firstLine": 310,
+    "lastLine": 483,
+    "len": 1775
+  },
+  "PopupMenu": {
+    "file": "popup.c",
+    "addr": "136c",
+    "segment": 25,
+    "firstLine": 487,
+    "lastLine": 628,
+    "len": 1484
+  },
+  "PopupMineralScanChoices": {
+    "file": "mine.c",
+    "addr": "4ecc",
+    "segment": 6,
+    "firstLine": 1739,
+    "lastLine": 1838,
+    "len": 1174
+  },
+  "PopupVCRMenu": {
+    "file": "vcr.c",
+    "addr": "4518",
+    "segment": 30,
+    "firstLine": 1657,
+    "lastLine": 1720,
+    "len": 989
+  },
+  "PopupWndProc": {
+    "file": "popup.c",
+    "addr": "0000",
+    "segment": 25,
+    "firstLine": 23,
+    "lastLine": 72,
+    "len": 311
+  },
+  "PrintMapDlg": {
+    "file": "report.c",
+    "addr": "a1c2",
+    "segment": 34,
+    "firstLine": 4194,
+    "lastLine": 4288,
+    "len": 738
+  },
+  "ProdCommandHandler": {
+    "file": "produce.c",
+    "addr": "1994",
+    "segment": 27,
+    "firstLine": 541,
+    "lastLine": 872,
+    "len": 6811
+  },
+  "Produce": {
+    "file": "turn2.c",
+    "addr": "0000",
+    "segment": 24,
+    "firstLine": 18,
+    "lastLine": 271,
+    "len": 3218
+  },
+  "ProductionDlg": {
+    "file": "produce.c",
+    "addr": "1204",
+    "segment": 27,
+    "firstLine": 303,
+    "lastLine": 538,
+    "len": 1936
+  },
+  "ProgressGaugeDlg": {
+    "file": "utilgen.c",
+    "addr": "647e",
+    "segment": 9,
+    "firstLine": 2496,
+    "lastLine": 2544,
+    "len": 375
+  },
+  "ProjectedResearchSpending": {
+    "file": "research.c",
+    "addr": "65ae",
+    "segment": 28,
+    "firstLine": 2551,
+    "lastLine": 2582,
+    "len": 305
+  },
+  "PromptSaveGame": {
+    "file": "file.c",
+    "addr": "43ee",
+    "segment": 15,
+    "firstLine": 1959,
+    "lastLine": 1974,
+    "len": 193
+  },
+  "PszCalcEnvVar": {
+    "file": "planet.c",
+    "addr": "5fcc",
+    "segment": 10,
+    "firstLine": 2429,
+    "lastLine": 2444,
+    "len": 139
+  },
+  "PszCalcGravity": {
+    "file": "planet.c",
+    "addr": "6058",
+    "segment": 10,
+    "firstLine": 2448,
+    "lastLine": 2466,
+    "len": 142
+  },
+  "PszFleetNameFromWord": {
+    "file": "util.c",
+    "addr": "2b5e",
+    "segment": 8,
+    "firstLine": 1147,
+    "lastLine": 1176,
+    "len": 267
+  },
+  "PszFormatIds": {
+    "file": "msg.c",
+    "addr": "924c",
+    "segment": 7,
+    "firstLine": 1673,
+    "lastLine": 1675,
+    "len": 44
+  },
+  "PszFormatMessage": {
+    "file": "msg.c",
+    "addr": "9220",
+    "segment": 7,
+    "firstLine": 1666,
+    "lastLine": 1668,
+    "len": 44
+  },
+  "PszFormatString": {
+    "file": "msg.c",
+    "addr": "85cc",
+    "segment": 7,
+    "firstLine": 1243,
+    "lastLine": 1570,
+    "len": 2459
+  },
+  "PszFromInt": {
+    "file": "utilgen.c",
+    "addr": "2274",
+    "segment": 9,
+    "firstLine": 445,
+    "lastLine": 453,
+    "len": 66
+  },
+  "PszFromLong": {
+    "file": "utilgen.c",
+    "addr": "22b6",
+    "segment": 9,
+    "firstLine": 457,
+    "lastLine": 466,
+    "len": 71
+  },
+  "PszFromLongK": {
+    "file": "utilgen.c",
+    "addr": "22fe",
+    "segment": 9,
+    "firstLine": 471,
+    "lastLine": 495,
+    "len": 322
+  },
+  "PszGetCompressedMessage": {
+    "file": "msg.c",
+    "addr": "9eb8",
+    "segment": 7,
+    "firstLine": 2052,
+    "lastLine": 2119,
+    "len": 351
+  },
+  "PszGetCompressedPlanet": {
+    "file": "utilgen.c",
+    "addr": "1d96",
+    "segment": 9,
+    "firstLine": 275,
+    "lastLine": 341,
+    "len": 462
+  },
+  "PszGetCompressedString": {
+    "file": "strings.c",
+    "addr": "743a",
+    "segment": 3,
+    "firstLine": 20,
+    "lastLine": 87,
+    "len": 351
+  },
+  "PszGetDestName": {
+    "file": "report.c",
+    "addr": "4f60",
+    "segment": 34,
+    "firstLine": 2084,
+    "lastLine": 2127,
+    "len": 339
+  },
+  "PszGetDistance": {
+    "file": "util.c",
+    "addr": "3f00",
+    "segment": 8,
+    "firstLine": 1647,
+    "lastLine": 1661,
+    "len": 227
+  },
+  "PszGetETA": {
+    "file": "report.c",
+    "addr": "51a8",
+    "segment": 34,
+    "firstLine": 2169,
+    "lastLine": 2230,
+    "len": 528
+  },
+  "PszGetFleetName": {
+    "file": "util.c",
+    "addr": "292c",
+    "segment": 8,
+    "firstLine": 1060,
+    "lastLine": 1125,
+    "len": 484
+  },
+  "PszGetLine": {
+    "file": "utilgen.c",
+    "addr": "68ba",
+    "segment": 9,
+    "firstLine": 2641,
+    "lastLine": 2661,
+    "len": 203
+  },
+  "PszGetLocName": {
+    "file": "util.c",
+    "addr": "3b08",
+    "segment": 8,
+    "firstLine": 1511,
+    "lastLine": 1529,
+    "len": 191
+  },
+  "PszGetMessageN": {
+    "file": "msg.c",
+    "addr": "8580",
+    "segment": 7,
+    "firstLine": 1219,
+    "lastLine": 1231,
+    "len": 76
+  },
+  "PszGetPlanetName": {
+    "file": "util.c",
+    "addr": "2c6a",
+    "segment": 8,
+    "firstLine": 1180,
+    "lastLine": 1196,
+    "len": 126
+  },
+  "PszGetTaskName": {
+    "file": "report.c",
+    "addr": "53b8",
+    "segment": 34,
+    "firstLine": 2233,
+    "lastLine": 2391,
+    "len": 1252
+  },
+  "PszGetThingName": {
+    "file": "util.c",
+    "addr": "26de",
+    "segment": 8,
+    "firstLine": 1010,
+    "lastLine": 1055,
+    "len": 590
+  },
+  "PszNameProdItem": {
+    "file": "produce.c",
+    "addr": "3c92",
+    "segment": 27,
+    "firstLine": 1045,
+    "lastLine": 1100,
+    "len": 653
+  },
+  "PszPlayerName": {
+    "file": "util.c",
+    "addr": "11f2",
+    "segment": 8,
+    "firstLine": 472,
+    "lastLine": 529,
+    "len": 618
+  },
+  "PszProductionETA": {
+    "file": "planet.c",
+    "addr": "310c",
+    "segment": 10,
+    "firstLine": 1236,
+    "lastLine": 1286,
+    "len": 554
+  },
+  "PtDisplayFactoryMineInfo": {
+    "file": "popup.c",
+    "addr": "3110",
+    "segment": 25,
+    "firstLine": 1095,
+    "lastLine": 1195,
+    "len": 615
+  },
+  "PtDisplayPlanetPopInfo": {
+    "file": "popup.c",
+    "addr": "228e",
+    "segment": 25,
+    "firstLine": 810,
+    "lastLine": 1005,
+    "len": 2775
+  },
+  "PtDisplayPlanetStateInfo": {
+    "file": "popup.c",
+    "addr": "1938",
+    "segment": 25,
+    "firstLine": 632,
+    "lastLine": 806,
+    "len": 2390
+  },
+  "PtDisplayResourceInfo": {
+    "file": "popup.c",
+    "addr": "3378",
+    "segment": 25,
+    "firstLine": 1199,
+    "lastLine": 1269,
+    "len": 483
+  },
+  "PtDisplayString": {
+    "file": "popup.c",
+    "addr": "355c",
+    "segment": 25,
+    "firstLine": 1273,
+    "lastLine": 1291,
+    "len": 128
+  },
+  "PtDisplayZipOrdInfo": {
+    "file": "popup.c",
+    "addr": "2d66",
+    "segment": 25,
+    "firstLine": 1009,
+    "lastLine": 1091,
+    "len": 938
+  },
+  "PtToScan": {
+    "file": "scan.c",
+    "addr": "0efc",
+    "segment": 12,
+    "firstLine": 495,
+    "lastLine": 530,
+    "len": 197
+  },
+  "PushRandom": {
+    "file": "utilgen.c",
+    "addr": "1440",
+    "segment": 9,
+    "firstLine": 29,
+    "lastLine": 36,
+    "len": 98
+  },
+  "QueueAiStarbases": {
+    "file": "aiutil.c",
+    "addr": "8524",
+    "segment": 19,
+    "firstLine": 3417,
+    "lastLine": 3477,
+    "len": 774
+  },
+  "QuickBuildDefenses": {
+    "file": "aiutil.c",
+    "addr": "6a7e",
+    "segment": 19,
+    "firstLine": 2803,
+    "lastLine": 2882,
+    "len": 902
+  },
+  "RaceCreationWizard": {
+    "file": "race.c",
+    "addr": "0000",
+    "segment": 29,
+    "firstLine": 169,
+    "lastLine": 316,
+    "len": 940
+  },
+  "RaceWizardDlg1": {
+    "file": "race.c",
+    "addr": "03ac",
+    "segment": 29,
+    "firstLine": 320,
+    "lastLine": 651,
+    "len": 3251
+  },
+  "RaceWizardDlg2": {
+    "file": "race.c",
+    "addr": "1060",
+    "segment": 29,
+    "firstLine": 655,
+    "lastLine": 831,
+    "len": 1850
+  },
+  "RaceWizardDlg3": {
+    "file": "race.c",
+    "addr": "2792",
+    "segment": 29,
+    "firstLine": 1222,
+    "lastLine": 1316,
+    "len": 762
+  },
+  "RaceWizardDlg4": {
+    "file": "race.c",
+    "addr": "320a",
+    "segment": 29,
+    "firstLine": 1551,
+    "lastLine": 1692,
+    "len": 1412
+  },
+  "RaceWizardDlg5": {
+    "file": "race.c",
+    "addr": "378e",
+    "segment": 29,
+    "firstLine": 1696,
+    "lastLine": 1815,
+    "len": 1056
+  },
+  "RaceWizardDlg6": {
+    "file": "race.c",
+    "addr": "3bae",
+    "segment": 29,
+    "firstLine": 1819,
+    "lastLine": 1947,
+    "len": 1279
+  },
+  "Random": {
+    "file": "utilgen.c",
+    "addr": "16d2",
+    "segment": 9,
+    "firstLine": 93,
+    "lastLine": 120,
+    "len": 439
+  },
+  "RandomEvents": {
+    "file": "turn2.c",
+    "addr": "3064",
+    "segment": 24,
+    "firstLine": 950,
+    "lastLine": 955,
+    "len": 35
+  },
+  "RandomSeedDlg": {
+    "file": "utilgen.c",
+    "addr": "188a",
+    "segment": 9,
+    "firstLine": 123,
+    "lastLine": 174,
+    "len": 451
+  },
+  "Randomize": {
+    "file": "utilgen.c",
+    "addr": "15ea",
+    "segment": 9,
+    "firstLine": 62,
+    "lastLine": 71,
+    "len": 112
+  },
+  "Randomize2": {
+    "file": "utilgen.c",
+    "addr": "165a",
+    "segment": 9,
+    "firstLine": 76,
+    "lastLine": 89,
+    "len": 120
+  },
+  "RandomizeTokOrder": {
+    "file": "battle.c",
+    "addr": "44d4",
+    "segment": 31,
+    "firstLine": 1613,
+    "lastLine": 1629,
+    "len": 224
+  },
+  "RcCtrTextOut": {
+    "file": "utilgen.c",
+    "addr": "28fc",
+    "segment": 9,
+    "firstLine": 674,
+    "lastLine": 691,
+    "len": 218
+  },
+  "ReadBigBlock": {
+    "file": "utilgen.c",
+    "addr": "5310",
+    "segment": 9,
+    "firstLine": 1965,
+    "lastLine": 1982,
+    "len": 164
+  },
+  "ReadIniSettings": {
+    "file": "init.c",
+    "addr": "124c",
+    "segment": 1,
+    "firstLine": 448,
+    "lastLine": 902,
+    "len": 6461
+  },
+  "ReadIniTileSettings": {
+    "file": "init.c",
+    "addr": "2b8a",
+    "segment": 1,
+    "firstLine": 906,
+    "lastLine": 951,
+    "len": 612
+  },
+  "ReadPlayerMessages": {
+    "file": "msg.c",
+    "addr": "994a",
+    "segment": 7,
+    "firstLine": 1875,
+    "lastLine": 1950,
+    "len": 651
+  },
+  "ReadRt": {
+    "file": "file.c",
+    "addr": "5168",
+    "segment": 15,
+    "firstLine": 2405,
+    "lastLine": 2427,
+    "len": 229
+  },
+  "ReadRtPlr": {
+    "file": "file.c",
+    "addr": "05e2",
+    "segment": 15,
+    "firstLine": 209,
+    "lastLine": 257,
+    "len": 557
+  },
+  "RedrawScanSel": {
+    "file": "scan.c",
+    "addr": "6f30",
+    "segment": 12,
+    "firstLine": 2688,
+    "lastLine": 2756,
+    "len": 555
+  },
+  "RefitFrameChildren": {
+    "file": "mdi.c",
+    "addr": "8c88",
+    "segment": 5,
+    "firstLine": 4329,
+    "lastLine": 4472,
+    "len": 1181
+  },
+  "ReflowColumn": {
+    "file": "planet.c",
+    "addr": "5b80",
+    "segment": 10,
+    "firstLine": 2287,
+    "lastLine": 2357,
+    "len": 593
+  },
+  "RegenShield": {
+    "file": "battle.c",
+    "addr": "3c16",
+    "segment": 31,
+    "firstLine": 1354,
+    "lastLine": 1365,
+    "len": 163
+  },
+  "RelationsDlg": {
+    "file": "battle.c",
+    "addr": "0088",
+    "segment": 31,
+    "firstLine": 55,
+    "lastLine": 157,
+    "len": 1094
+  },
+  "RemoteTerraforming": {
+    "file": "turn2.c",
+    "addr": "4c56",
+    "segment": 24,
+    "firstLine": 1545,
+    "lastLine": 1607,
+    "len": 852
+  },
+  "RemoveIshdefFromAllQueues": {
+    "file": "ship.c",
+    "addr": "c5e6",
+    "segment": 11,
+    "firstLine": 4478,
+    "lastLine": 4518,
+    "len": 582
+  },
+  "RenameDlg": {
+    "file": "ship2.c",
+    "addr": "0a68",
+    "segment": 17,
+    "firstLine": 302,
+    "lastLine": 364,
+    "len": 661
+  },
+  "RenameZipDlg": {
+    "file": "ship2.c",
+    "addr": "0880",
+    "segment": 17,
+    "firstLine": 246,
+    "lastLine": 298,
+    "len": 487
+  },
+  "ReportColumnPopup": {
+    "file": "report.c",
+    "addr": "74d4",
+    "segment": 34,
+    "firstLine": 3119,
+    "lastLine": 3274,
+    "len": 1569
+  },
+  "ReportDlg": {
+    "file": "report.c",
+    "addr": "0018",
+    "segment": 34,
+    "firstLine": 117,
+    "lastLine": 440,
+    "len": 2511
+  },
+  "ResearchDlg": {
+    "file": "research.c",
+    "addr": "0000",
+    "segment": 28,
+    "firstLine": 30,
+    "lastLine": 249,
+    "len": 2313
+  },
+  "ResetHb": {
+    "file": "memory.c",
+    "addr": "0348",
+    "segment": 13,
+    "firstLine": 134,
+    "lastLine": 145,
+    "len": 106
+  },
+  "ResetMessages": {
+    "file": "msg.c",
+    "addr": "98d6",
+    "segment": 7,
+    "firstLine": 1861,
+    "lastLine": 1872,
+    "len": 115
+  },
+  "RestoreGameState": {
+    "file": "tutor.c",
+    "addr": "0e1c",
+    "segment": 32,
+    "firstLine": 426,
+    "lastLine": 454,
+    "len": 282
+  },
+  "RestoreSelection": {
+    "file": "mdi.c",
+    "addr": "2614",
+    "segment": 5,
+    "firstLine": 1264,
+    "lastLine": 1337,
+    "len": 603
+  },
+  "RgFromStream": {
+    "file": "file.c",
+    "addr": "53f4",
+    "segment": 15,
+    "firstLine": 2492,
+    "lastLine": 2512,
+    "len": 138
+  },
+  "RgToStream": {
+    "file": "save.c",
+    "addr": "9554",
+    "segment": 15,
+    "firstLine": 1469,
+    "lastLine": 1483,
+    "len": 104
+  },
+  "RightTextOut": {
+    "file": "utilgen.c",
+    "addr": "29d6",
+    "segment": 9,
+    "firstLine": 695,
+    "lastLine": 721,
+    "len": 292
+  },
+  "SatisfyOrders": {
+    "file": "turn3.c",
+    "addr": "6798",
+    "segment": 23,
+    "firstLine": 18,
+    "lastLine": 1216,
+    "len": 14112
+  },
+  "SaveGameState": {
+    "file": "tutor.c",
+    "addr": "0c90",
+    "segment": 32,
+    "firstLine": 393,
+    "lastLine": 423,
+    "len": 395
+  },
+  "ScanToLogical": {
+    "file": "scan.c",
+    "addr": "7490",
+    "segment": 12,
+    "firstLine": 2878,
+    "lastLine": 2888,
+    "len": 115
+  },
+  "ScanToPt": {
+    "file": "scan.c",
+    "addr": "0fc2",
+    "segment": 12,
+    "firstLine": 534,
+    "lastLine": 569,
+    "len": 199
+  },
+  "ScannerWndProc": {
+    "file": "scan.c",
+    "addr": "0032",
+    "segment": 12,
+    "firstLine": 73,
+    "lastLine": 490,
+    "len": 3785
+  },
+  "ScoreFromGiveAndTakeAndTactic": {
+    "file": "battle.c",
+    "addr": "5e34",
+    "segment": 31,
+    "firstLine": 2188,
+    "lastLine": 2220,
+    "len": 227
+  },
+  "ScoreGuessBattleDamage": {
+    "file": "battle.c",
+    "addr": "598c",
+    "segment": 31,
+    "firstLine": 2077,
+    "lastLine": 2184,
+    "len": 1191
+  },
+  "ScoreXDlg": {
+    "file": "report.c",
+    "addr": "0f66",
+    "segment": 34,
+    "firstLine": 584,
+    "lastLine": 711,
+    "len": 1104
+  },
+  "ScrollScanner": {
+    "file": "scan.c",
+    "addr": "6d30",
+    "segment": 12,
+    "firstLine": 2621,
+    "lastLine": 2684,
+    "len": 512
+  },
+  "SelectAdjFleet": {
+    "file": "ship.c",
+    "addr": "3d32",
+    "segment": 11,
+    "firstLine": 1468,
+    "lastLine": 1539,
+    "len": 732
+  },
+  "SelectAdjPlanet": {
+    "file": "planet.c",
+    "addr": "44da",
+    "segment": 10,
+    "firstLine": 1733,
+    "lastLine": 1821,
+    "len": 627
+  },
+  "SelectOursAtObject": {
+    "file": "util.c",
+    "addr": "08f2",
+    "segment": 8,
+    "firstLine": 275,
+    "lastLine": 333,
+    "len": 575
+  },
+  "SendBattleMessages": {
+    "file": "battle.c",
+    "addr": "9c0e",
+    "segment": 31,
+    "firstLine": 3698,
+    "lastLine": 4149,
+    "len": 4599
+  },
+  "SetAiFleetIdealSpeed": {
+    "file": "aiutil.c",
+    "addr": "1d9e",
+    "segment": 19,
+    "firstLine": 1045,
+    "lastLine": 1176,
+    "len": 607
+  },
+  "SetBuildSelection": {
+    "file": "build.c",
+    "addr": "53da",
+    "segment": 26,
+    "firstLine": 2075,
+    "lastLine": 2093,
+    "len": 155
+  },
+  "SetFileSeeds": {
+    "file": "utilgen.c",
+    "addr": "1a7c",
+    "segment": 9,
+    "firstLine": 189,
+    "lastLine": 192,
+    "len": 41
+  },
+  "SetFileXorStream": {
+    "file": "utilgen.c",
+    "addr": "1aa6",
+    "segment": 9,
+    "firstLine": 195,
+    "lastLine": 212,
+    "len": 173
+  },
+  "SetFilteringGroups": {
+    "file": "msg.c",
+    "addr": "a018",
+    "segment": 7,
+    "firstLine": 2122,
+    "lastLine": 2171,
+    "len": 2251
+  },
+  "SetFleetDropDownSel": {
+    "file": "ship.c",
+    "addr": "400e",
+    "segment": 11,
+    "firstLine": 1543,
+    "lastLine": 1563,
+    "len": 227
+  },
+  "SetHScrollBar": {
+    "file": "report.c",
+    "addr": "09e8",
+    "segment": 34,
+    "firstLine": 443,
+    "lastLine": 498,
+    "len": 453
+  },
+  "SetMineralTitleBar": {
+    "file": "mine.c",
+    "addr": "47dc",
+    "segment": 6,
+    "firstLine": 1560,
+    "lastLine": 1620,
+    "len": 651
+  },
+  "SetMsgTitle": {
+    "file": "msg.c",
+    "addr": "7218",
+    "segment": 7,
+    "firstLine": 631,
+    "lastLine": 783,
+    "len": 1520
+  },
+  "SetNGWTitle": {
+    "file": "create.c",
+    "addr": "a320",
+    "segment": 16,
+    "firstLine": 3582,
+    "lastLine": 3589,
+    "len": 80
+  },
+  "SetOrdersLbSel": {
+    "file": "ship.c",
+    "addr": "9354",
+    "segment": 11,
+    "firstLine": 3546,
+    "lastLine": 3554,
+    "len": 154
+  },
+  "SetPlanetTitleBar": {
+    "file": "planet.c",
+    "addr": "3dec",
+    "segment": 10,
+    "firstLine": 1549,
+    "lastLine": 1568,
+    "len": 142
+  },
+  "SetRCWTitle": {
+    "file": "race.c",
+    "addr": "5ab8",
+    "segment": 29,
+    "firstLine": 2637,
+    "lastLine": 2644,
+    "len": 80
+  },
+  "SetRaceGrbit": {
+    "file": "race.c",
+    "addr": "31b8",
+    "segment": 29,
+    "firstLine": 1537,
+    "lastLine": 1547,
+    "len": 81
+  },
+  "SetRaceStat": {
+    "file": "race.c",
+    "addr": "3114",
+    "segment": 29,
+    "firstLine": 1513,
+    "lastLine": 1525,
+    "len": 97
+  },
+  "SetScanScrollBars": {
+    "file": "scan.c",
+    "addr": "6c14",
+    "segment": 12,
+    "firstLine": 2578,
+    "lastLine": 2617,
+    "len": 283
+  },
+  "SetScanWp": {
+    "file": "scan.c",
+    "addr": "8c5a",
+    "segment": 12,
+    "firstLine": 3484,
+    "lastLine": 3497,
+    "len": 106
+  },
+  "SetSzWorkFromDt": {
+    "file": "save.c",
+    "addr": "8cfe",
+    "segment": 15,
+    "firstLine": 1209,
+    "lastLine": 1243,
+    "len": 279
+  },
+  "SetVCCheck": {
+    "file": "create.c",
+    "addr": "b5bc",
+    "segment": 16,
+    "firstLine": 3687,
+    "lastLine": 3692,
+    "len": 79
+  },
+  "SetVCRBoard": {
+    "file": "vcr.c",
+    "addr": "08d8",
+    "segment": 30,
+    "firstLine": 382,
+    "lastLine": 464,
+    "len": 1464
+  },
+  "SetVCVal": {
+    "file": "create.c",
+    "addr": "b644",
+    "segment": 16,
+    "firstLine": 3704,
+    "lastLine": 3726,
+    "len": 203
+  },
+  "SetVisPFFinish": {
+    "file": "save.c",
+    "addr": "c41c",
+    "segment": 15,
+    "firstLine": 2526,
+    "lastLine": 2570,
+    "len": 1078
+  },
+  "SetVisPFFleets": {
+    "file": "save.c",
+    "addr": "a100",
+    "segment": 15,
+    "firstLine": 1676,
+    "lastLine": 1857,
+    "len": 2781
+  },
+  "SetVisPFInit": {
+    "file": "save.c",
+    "addr": "9654",
+    "segment": 15,
+    "firstLine": 1515,
+    "lastLine": 1672,
+    "len": 2731
+  },
+  "SetVisPFPlanets": {
+    "file": "save.c",
+    "addr": "abde",
+    "segment": 15,
+    "firstLine": 2108,
+    "lastLine": 2348,
+    "len": 3600
+  },
+  "SetVisPFThings": {
+    "file": "save.c",
+    "addr": "b9ee",
+    "segment": 15,
+    "firstLine": 2353,
+    "lastLine": 2521,
+    "len": 2606
+  },
+  "SetVisiblePlanFleet": {
+    "file": "save.c",
+    "addr": "95bc",
+    "segment": 15,
+    "firstLine": 1488,
+    "lastLine": 1511,
+    "len": 151
+  },
+  "SetWindowIniString": {
+    "file": "mdi.c",
+    "addr": "79f6",
+    "segment": 5,
+    "firstLine": 3958,
+    "lastLine": 3970,
+    "len": 128
+  },
+  "ShipBuilder": {
+    "file": "build.c",
+    "addr": "008c",
+    "segment": 26,
+    "firstLine": 93,
+    "lastLine": 118,
+    "len": 211
+  },
+  "ShipCommandProc": {
+    "file": "ship.c",
+    "addr": "2640",
+    "segment": 11,
+    "firstLine": 996,
+    "lastLine": 1463,
+    "len": 5874
+  },
+  "ShowMainControls": {
+    "file": "build.c",
+    "addr": "0160",
+    "segment": 26,
+    "firstLine": 121,
+    "lastLine": 134,
+    "len": 284
+  },
+  "ShowProgressGauge": {
+    "file": "utilgen.c",
+    "addr": "636c",
+    "segment": 9,
+    "firstLine": 2438,
+    "lastLine": 2447,
+    "len": 69
+  },
+  "ShowTooltip": {
+    "file": "tb.c",
+    "addr": "17ea",
+    "segment": 14,
+    "firstLine": 844,
+    "lastLine": 888,
+    "len": 505
+  },
+  "ShowTutor": {
+    "file": "tutor.c",
+    "addr": "0374",
+    "segment": 32,
+    "firstLine": 136,
+    "lastLine": 141,
+    "len": 75
+  },
+  "SimpleNewGameDlg": {
+    "file": "create.c",
+    "addr": "76aa",
+    "segment": 16,
+    "firstLine": 2410,
+    "lastLine": 2606,
+    "len": 2023
+  },
+  "SlotDlg": {
+    "file": "build.c",
+    "addr": "0550",
+    "segment": 26,
+    "firstLine": 199,
+    "lastLine": 933,
+    "len": 8447
+  },
+  "SortReportCache": {
+    "file": "report.c",
+    "addr": "589c",
+    "segment": 34,
+    "firstLine": 2399,
+    "lastLine": 2475,
+    "len": 795
+  },
+  "SpankTheCheaters": {
+    "file": "battle.c",
+    "addr": "192a",
+    "segment": 31,
+    "firstLine": 544,
+    "lastLine": 628,
+    "len": 1260
+  },
+  "SpdOfShip": {
+    "file": "battle.c",
+    "addr": "339c",
+    "segment": 31,
+    "firstLine": 1157,
+    "lastLine": 1272,
+    "len": 1265
+  },
+  "SplitOutShdefs": {
+    "file": "aiutil.c",
+    "addr": "98d8",
+    "segment": 19,
+    "firstLine": 3790,
+    "lastLine": 3857,
+    "len": 568
+  },
+  "StargateRangeFromLppl": {
+    "file": "planet.c",
+    "addr": "7cfa",
+    "segment": 10,
+    "firstLine": 3211,
+    "lastLine": 3242,
+    "len": 415
+  },
+  "StarsCopyFile": {
+    "file": "utilgen.c",
+    "addr": "1ffa",
+    "segment": 9,
+    "firstLine": 365,
+    "lastLine": 412,
+    "len": 357
+  },
+  "StartTutor": {
+    "file": "tutor.c",
+    "addr": "06b4",
+    "segment": 32,
+    "firstLine": 213,
+    "lastLine": 318,
+    "len": 891
+  },
+  "StickyDlgPos": {
+    "file": "utilgen.c",
+    "addr": "3094",
+    "segment": 9,
+    "firstLine": 870,
+    "lastLine": 906,
+    "len": 270
+  },
+  "StreamClose": {
+    "file": "file.c",
+    "addr": "53cc",
+    "segment": 15,
+    "firstLine": 2482,
+    "lastLine": 2488,
+    "len": 40
+  },
+  "StreamOpen": {
+    "file": "file.c",
+    "addr": "52ae",
+    "segment": 15,
+    "firstLine": 2446,
+    "lastLine": 2479,
+    "len": 286
+  },
+  "SweepForMines": {
+    "file": "turn2.c",
+    "addr": "76a4",
+    "segment": 24,
+    "firstLine": 2471,
+    "lastLine": 2609,
+    "len": 1962
+  },
+  "SzVersion": {
+    "file": "stars.c",
+    "addr": "1212",
+    "segment": 4,
+    "firstLine": 718,
+    "lastLine": 739,
+    "len": 64
+  },
+  "TargetCyberArmada": {
+    "file": "ai4.c",
+    "addr": "51a4",
+    "segment": 22,
+    "firstLine": 2040,
+    "lastLine": 2158,
+    "len": 1245
+  },
+  "TargetMacArmada": {
+    "file": "ai3.c",
+    "addr": "3e3a",
+    "segment": 21,
+    "firstLine": 1539,
+    "lastLine": 1651,
+    "len": 1201
+  },
+  "TbWndProc": {
+    "file": "tb.c",
+    "addr": "001e",
+    "segment": 14,
+    "firstLine": 68,
+    "lastLine": 282,
+    "len": 1745
+  },
+  "TechStatus": {
+    "file": "parts.c",
+    "addr": "6148",
+    "segment": 2,
+    "firstLine": 394,
+    "lastLine": 420,
+    "len": 352
+  },
+  "TerminateToolbarFocus": {
+    "file": "tb.c",
+    "addr": "1680",
+    "segment": 14,
+    "firstLine": 791,
+    "lastLine": 832,
+    "len": 362
+  },
+  "ThingDecay": {
+    "file": "turn2.c",
+    "addr": "70c6",
+    "segment": 24,
+    "firstLine": 2356,
+    "lastLine": 2455,
+    "len": 1393
+  },
+  "TitleWndProc": {
+    "file": "mdi.c",
+    "addr": "9126",
+    "segment": 5,
+    "firstLine": 4480,
+    "lastLine": 4761,
+    "len": 1818
+  },
+  "TooltipWndProc": {
+    "file": "tb.c",
+    "addr": "19e4",
+    "segment": 14,
+    "firstLine": 893,
+    "lastLine": 1007,
+    "len": 910
+  },
+  "TossNonAutoBuildItems": {
+    "file": "turn2.c",
+    "addr": "5aec",
+    "segment": 24,
+    "firstLine": 1869,
+    "lastLine": 1892,
+    "len": 360
+  },
+  "TransferDlg": {
+    "file": "ship.c",
+    "addr": "5686",
+    "segment": 11,
+    "firstLine": 2092,
+    "lastLine": 2204,
+    "len": 912
+  },
+  "TransferStuff": {
+    "file": "ship.c",
+    "addr": "4faa",
+    "segment": 11,
+    "firstLine": 1889,
+    "lastLine": 2086,
+    "len": 1755
+  },
+  "TransferToOthers": {
+    "file": "turn2.c",
+    "addr": "3088",
+    "segment": 24,
+    "firstLine": 959,
+    "lastLine": 1036,
+    "len": 1114
+  },
+  "TurnLog": {
+    "file": "util.c",
+    "addr": "80c2",
+    "segment": 8,
+    "firstLine": 3250,
+    "lastLine": 3258,
+    "len": 100
+  },
+  "TutorDlg": {
+    "file": "tutor.c",
+    "addr": "0000",
+    "segment": 32,
+    "firstLine": 20,
+    "lastLine": 92,
+    "len": 617
+  },
+  "TutorError": {
+    "file": "tutor.c",
+    "addr": "67ae",
+    "segment": 32,
+    "firstLine": 2914,
+    "lastLine": 2923,
+    "len": 174
+  },
+  "UlFleetPower": {
+    "file": "aiutil.c",
+    "addr": "14de",
+    "segment": 19,
+    "firstLine": 847,
+    "lastLine": 861,
+    "len": 198
+  },
+  "UninhabitPlanet": {
+    "file": "planet.c",
+    "addr": "8732",
+    "segment": 10,
+    "firstLine": 3439,
+    "lastLine": 3464,
+    "len": 397
+  },
+  "UnmarkMineFields": {
+    "file": "turn2.c",
+    "addr": "7638",
+    "segment": 24,
+    "firstLine": 2459,
+    "lastLine": 2466,
+    "len": 107
+  },
+  "UnpackBattlePlan": {
+    "file": "file.c",
+    "addr": "40ce",
+    "segment": 15,
+    "firstLine": 1834,
+    "lastLine": 1875,
+    "len": 221
+  },
+  "UpdateBattleRecords": {
+    "file": "file.c",
+    "addr": "41ac",
+    "segment": 15,
+    "firstLine": 1879,
+    "lastLine": 1924,
+    "len": 381
+  },
+  "UpdateGuesses": {
+    "file": "turn2.c",
+    "addr": "532c",
+    "segment": 24,
+    "firstLine": 1704,
+    "lastLine": 1748,
+    "len": 632
+  },
+  "UpdateOrdersDDs": {
+    "file": "ship.c",
+    "addr": "93ee",
+    "segment": 11,
+    "firstLine": 3558,
+    "lastLine": 3716,
+    "len": 1608
+  },
+  "UpdatePlayerScores": {
+    "file": "turn2.c",
+    "addr": "6258",
+    "segment": 24,
+    "firstLine": 2067,
+    "lastLine": 2260,
+    "len": 2930
+  },
+  "UpdatePopulations": {
+    "file": "turn2.c",
+    "addr": "50a0",
+    "segment": 24,
+    "firstLine": 1649,
+    "lastLine": 1693,
+    "len": 652
+  },
+  "UpdateProgressGauge": {
+    "file": "utilgen.c",
+    "addr": "63da",
+    "segment": 9,
+    "firstLine": 2461,
+    "lastLine": 2492,
+    "len": 163
+  },
+  "UpdateResearchStatus": {
+    "file": "turn2.c",
+    "addr": "80fe",
+    "segment": 24,
+    "firstLine": 2673,
+    "lastLine": 2937,
+    "len": 2673
+  },
+  "UpdateShdefCost": {
+    "file": "util.c",
+    "addr": "47b0",
+    "segment": 8,
+    "firstLine": 1865,
+    "lastLine": 1940,
+    "len": 1009
+  },
+  "UpdateSlotGlobals": {
+    "file": "build.c",
+    "addr": "6528",
+    "segment": 26,
+    "firstLine": 2453,
+    "lastLine": 2503,
+    "len": 493
+  },
+  "UpdateXferBtns": {
+    "file": "ship.c",
+    "addr": "66a8",
+    "segment": 11,
+    "firstLine": 2485,
+    "lastLine": 2530,
+    "len": 608
+  },
+  "VCRDlg": {
+    "file": "vcr.c",
+    "addr": "0e90",
+    "segment": 30,
+    "firstLine": 474,
+    "lastLine": 790,
+    "len": 2734
+  },
+  "ValidateStarbaseHistory": {
+    "file": "aiutil.c",
+    "addr": "4cf0",
+    "segment": 19,
+    "firstLine": 2111,
+    "lastLine": 2300,
+    "len": 2528
+  },
+  "ValidateWaypoints": {
+    "file": "util.c",
+    "addr": "68c6",
+    "segment": 8,
+    "firstLine": 2684,
+    "lastLine": 2845,
+    "len": 1979
+  },
+  "VerifyTurns": {
+    "file": "mdi.c",
+    "addr": "6686",
+    "segment": 5,
+    "firstLine": 3265,
+    "lastLine": 3354,
+    "len": 784
+  },
+  "WFromLpfl": {
+    "file": "util.c",
+    "addr": "2b10",
+    "segment": 8,
+    "firstLine": 1130,
+    "lastLine": 1142,
+    "len": 78
+  },
+  "WPackLong": {
+    "file": "util.c",
+    "addr": "4ba2",
+    "segment": 8,
+    "firstLine": 1944,
+    "lastLine": 1955,
+    "len": 95
+  },
+  "WinMain": {
+    "file": "stars.c",
+    "addr": "0000",
+    "segment": 4,
+    "firstLine": 129,
+    "lastLine": 397,
+    "len": 1699
+  },
+  "WrapTextOut": {
+    "file": "utilgen.c",
+    "addr": "25fe",
+    "segment": 9,
+    "firstLine": 572,
+    "lastLine": 642,
+    "len": 525
+  },
+  "WriteBOF": {
+    "file": "save.c",
+    "addr": "8ea4",
+    "segment": 15,
+    "firstLine": 1275,
+    "lastLine": 1300,
+    "len": 421
+  },
+  "WriteBattlePlan": {
+    "file": "save.c",
+    "addr": "89b8",
+    "segment": 15,
+    "firstLine": 1131,
+    "lastLine": 1165,
+    "len": 291
+  },
+  "WriteBattles": {
+    "file": "save.c",
+    "addr": "709c",
+    "segment": 15,
+    "firstLine": 605,
+    "lastLine": 791,
+    "len": 2510
+  },
+  "WriteFleet": {
+    "file": "save.c",
+    "addr": "81c6",
+    "segment": 15,
+    "firstLine": 961,
+    "lastLine": 1086,
+    "len": 1518
+  },
+  "WriteIniSettings": {
+    "file": "mdi.c",
+    "addr": "7a76",
+    "segment": 5,
+    "firstLine": 3974,
+    "lastLine": 4325,
+    "len": 4625
+  },
+  "WriteMemRt": {
+    "file": "log.c",
+    "addr": "a130",
+    "segment": 10,
+    "firstLine": 676,
+    "lastLine": 707,
+    "len": 247
+  },
+  "WriteOrders": {
+    "file": "save.c",
+    "addr": "547e",
+    "segment": 15,
+    "firstLine": 20,
+    "lastLine": 33,
+    "len": 157
+  },
+  "WritePlanet": {
+    "file": "save.c",
+    "addr": "7a6a",
+    "segment": 15,
+    "firstLine": 796,
+    "lastLine": 955,
+    "len": 1883
+  },
+  "WritePlayerMessages": {
+    "file": "msg.c",
+    "addr": "9702",
+    "segment": 7,
+    "firstLine": 1816,
+    "lastLine": 1858,
+    "len": 468
+  },
+  "WriteRt": {
+    "file": "save.c",
+    "addr": "947c",
+    "segment": 15,
+    "firstLine": 1445,
+    "lastLine": 1465,
+    "len": 215
+  },
+  "WriteRtPlr": {
+    "file": "save.c",
+    "addr": "551c",
+    "segment": 15,
+    "firstLine": 37,
+    "lastLine": 92,
+    "len": 561
+  },
+  "WriteRtShDef": {
+    "file": "save.c",
+    "addr": "574e",
+    "segment": 15,
+    "firstLine": 96,
+    "lastLine": 155,
+    "len": 534
+  },
+  "WriteRtString": {
+    "file": "save.c",
+    "addr": "87b4",
+    "segment": 15,
+    "firstLine": 1089,
+    "lastLine": 1106,
+    "len": 169
+  },
+  "WtFromLpfl": {
+    "file": "util.c",
+    "addr": "7a68",
+    "segment": 8,
+    "firstLine": 3097,
+    "lastLine": 3110,
+    "len": 215
+  },
+  "WtMaxShdefStat": {
+    "file": "ship.c",
+    "addr": "41b2",
+    "segment": 11,
+    "firstLine": 1589,
+    "lastLine": 1634,
+    "len": 771
+  },
+  "XferAiSupply": {
+    "file": "aiutil.c",
+    "addr": "0ad0",
+    "segment": 19,
+    "firstLine": 561,
+    "lastLine": 601,
+    "len": 241
+  },
+  "XferAiTroopers": {
+    "file": "aiutil.c",
+    "addr": "0bc2",
+    "segment": 19,
+    "firstLine": 606,
+    "lastLine": 631,
+    "len": 182
+  },
+  "XferSupply": {
+    "file": "ship.c",
+    "addr": "64cc",
+    "segment": 11,
+    "firstLine": 2454,
+    "lastLine": 2481,
+    "len": 476
+  },
+  "XorFileBuf": {
+    "file": "utilgen.c",
+    "addr": "1cc4",
+    "segment": 9,
+    "firstLine": 239,
+    "lastLine": 262,
+    "len": 176
+  },
+  "ZipOrderDlg": {
+    "file": "ship2.c",
+    "addr": "0000",
+    "segment": 17,
+    "firstLine": 22,
+    "lastLine": 230,
+    "len": 2097
+  },
+  "ZipProdDlg": {
+    "file": "produce.c",
+    "addr": "5490",
+    "segment": 27,
+    "firstLine": 1527,
+    "lastLine": 1753,
+    "len": 2400
+  },
+  "_Draw3dFrame": {
+    "file": "utilgen.c",
+    "addr": "336a",
+    "segment": 9,
+    "firstLine": 954,
+    "lastLine": 993,
+    "len": 481
+  },
+  "iAddAttackFleet": {
+    "file": "ai4.c",
+    "addr": "4eba",
+    "segment": 22,
+    "firstLine": 1990,
+    "lastLine": 2035,
+    "len": 746
+  },
+  "iBuildCyberStarbase": {
+    "file": "ai4.c",
+    "addr": "45de",
+    "segment": 22,
+    "firstLine": 1738,
+    "lastLine": 1760,
+    "len": 209
+  }
+}

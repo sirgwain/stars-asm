@@ -9,6 +9,7 @@ import (
 	"github.com/sirgwain/stars-asm/dasm/typeinfo"
 )
 
+// LoadStars loads the typed environment required for analysis and decompilation.
 func LoadStars(opt Options) (*Env, error) {
 	exePath := opt.ExePath()
 
@@ -16,6 +17,9 @@ func LoadStars(opt Options) (*Env, error) {
 	db, err := nb09.Load(exePath)
 	if err != nil {
 		return nil, fmt.Errorf("load nb09 %s: %w", exePath, err)
+	}
+	if len(db.AlignSyms) == 0 || len(db.GlobalTypes.Records) == 0 {
+		return nil, fmt.Errorf("%s lacks detailed procedure/type records; use dasm asm --exe %s for assembly-only inspection", exePath, exePath)
 	}
 	sdb, err := typeinfo.Load(opt.InputDir, db)
 	if err != nil {

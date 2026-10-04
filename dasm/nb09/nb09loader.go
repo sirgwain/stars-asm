@@ -24,6 +24,7 @@ type nb09Info struct {
 
 var (
 	ErrNB09Malformed = errors.New("NB09 data malformed")
+	ErrNB09NotFound  = errors.New("NB09 signature not found")
 )
 
 func Load(path string) (*NB09DB, error) {
@@ -65,11 +66,16 @@ func loadNB09FromExePath(path string) ([]byte, nb09Info, error) {
 // It returns a subslice of exe (no copy) spanning the NB09 blob.
 func locateAndSliceNB09(exe []byte) ([]byte, nb09Info, error) {
 	// Find a candidate NB09 base that yields a plausible directory.
+	foundSignature := false
 	for base := 0; ; {
 		i := bytes.Index(exe[base:], []byte("NB09"))
 		if i < 0 {
-			return nil, nb09Info{}, fmt.Errorf("NB09 signature not found")
+			if foundSignature {
+				return nil, nb09Info{}, ErrNB09Malformed
+			}
+			return nil, nb09Info{}, ErrNB09NotFound
 		}
+		foundSignature = true
 		base += i
 
 		// Need at least signature + lfoDir

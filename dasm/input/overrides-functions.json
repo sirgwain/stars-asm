@@ -797,7 +797,7 @@
         { "name": "szSrc", "ctype": "char *" },
         { "name": "szDst", "ctype": "char *" }
       ],
-      "callconv": "pascal"
+      "callconv": "cdecl"
     },
     { "name": "HbrGet", "ret": "HBRUSH", "params": [{ "name": "cr", "ctype": "COLORREF" }], "callconv": "stdcall" },
     { "name": "HpalFromDib", "ret": "HPALETTE", "params": [{ "name": "hdib", "ctype": "HGLOBAL" }], "callconv": "stdcall" },

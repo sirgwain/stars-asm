@@ -7,6 +7,8 @@ import (
 	"os"
 	"sort"
 	"strings"
+
+	"github.com/sirgwain/stars-asm/dasm/typeinfo"
 )
 
 // Minimal NE loader: enough to map (segment#, segment offset) -> file offset.
@@ -33,6 +35,8 @@ type SegmentImage struct {
 }
 
 type ImageNE struct {
+	EntryPoint     typeinfo.Addr // Initial NE CS:IP, used for symbol-free disassembly.
+	DataSegment    uint16        // Initial automatic data segment, used for public data references.
 	alignShift     uint16
 	segmentHeaders []neSegEntry
 	Segs           []SegmentImage // 1-based logical segment index => Segs[seg-1]
@@ -175,6 +179,8 @@ func OpenNE(exePath string) (*ImageNE, error) {
 	}
 
 	img := &ImageNE{
+		EntryPoint:     typeinfo.Addr{Seg: binary.LittleEndian.Uint16(neh[0x16:0x18]), Off: uint32(binary.LittleEndian.Uint16(neh[0x14:0x16]))},
+		DataSegment:    binary.LittleEndian.Uint16(neh[0x0e:0x10]),
 		alignShift:     alignShift,
 		segmentHeaders: make([]neSegEntry, segCount),
 		Segs:           make([]SegmentImage, segCount),

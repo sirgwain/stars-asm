@@ -37,6 +37,7 @@ const (
 
 	// Segment register push/pop
 	OP_PUSH_ES byte = 0x06
+	OP_PUSH_CS byte = 0x0E
 	OP_POP_ES  byte = 0x07
 	OP_PUSH_SS byte = 0x16
 	OP_POP_SS  byte = 0x17

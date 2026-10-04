@@ -260,7 +260,7 @@ type MemRef struct {
 
 	MemSize int // 0 = unknown; 1/2/4/8/10 = byte count of the referenced memory value.
 	dispLen int // 0/1/2 for length accounting
-	index   Reg // set by move [bx+si] style index operations, not used in Stars
+	index   Reg // Second register in 16-bit addressing modes such as [bx+di].
 }
 
 func (m MemRef) String() string {
@@ -276,6 +276,9 @@ func (m MemRef) String() string {
 	}
 
 	inner := m.Base.String()
+	if m.index != RegNone {
+		inner += "+" + m.index.String()
+	}
 
 	// Add displacement, if any.
 	if m.Disp != 0 {

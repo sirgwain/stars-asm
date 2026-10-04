@@ -128,6 +128,7 @@ func buildDecodeTable() {
 
 	// PUSH/POP segment registers.
 	set(OP_PUSH_ES, hPushSeg(RegES))
+	set(OP_PUSH_CS, hPushSeg(RegCS))
 	set(OP_POP_ES, hPopSeg(RegES))
 	set(OP_PUSH_SS, hPushSeg(RegSS))
 	set(OP_POP_SS, hPopSeg(RegSS))

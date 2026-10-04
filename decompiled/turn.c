@@ -332,7 +332,7 @@ int16_t FGenerateTurn() {
             }
             remove(szT);
             if (i >= 0 && rgfNoXFile[i] != 0) {
-                StarsCopyFile(szT, szBase);
+                StarsCopyFile(szBase, szT);
             } else {
                 rename(szBase, szT);
             }
