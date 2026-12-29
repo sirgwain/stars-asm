@@ -1,6 +1,7 @@
 package ir
 
 import (
+	"slices"
 	"testing"
 
 	"github.com/sirgwain/stars-asm/dasm/stars/machine"
@@ -72,6 +73,34 @@ func TestLowerDeclaresSurvivingScratchSymbols(t *testing.T) {
 	}
 	if got.Locals[0].Name != "scratch_bp_m4" || got.Locals[0].Type != typeinfo.U16 {
 		t.Fatalf("scratch local = %#v, want uint16_t scratch_bp_m4", got.Locals[0])
+	}
+}
+
+// TestLowerMergesBlockScopedLocals verifies that block locals sharing a name
+// become one declaration large enough for every block.
+func TestLowerMergesBlockScopedLocals(t *testing.T) {
+	char := &typeinfo.Primitive{TypeKind: typeinfo.KInt, Name: "char", Size: 1, Signed: true}
+	array := func(elem typeinfo.Type, count int) typeinfo.Type {
+		return &typeinfo.Array{Elem: elem, Count: count}
+	}
+	fn := &typeinfo.Function{Name: "Menus", Ret: typeinfo.U16, Vars: []typeinfo.FunctionVar{
+		{Name: "rgid", Type: array(typeinfo.I32, 12), BPOffset: -0x56, ScopeID: 1},
+		{Name: "c", Type: typeinfo.I16, BPOffset: -0x22, ScopeID: 1},
+		{Name: "rgsz", Type: array(array(char, 9), 16), BPOffset: -0x100, ScopeID: 1},
+		{Name: "rgid", Type: array(typeinfo.I32, 20), BPOffset: -0x88, ScopeID: 2},
+		{Name: "c", Type: typeinfo.I16, BPOffset: -0x38, ScopeID: 2},
+		{Name: "rgsz", Type: array(array(char, 32), 10), BPOffset: -0x200, ScopeID: 2},
+		{Name: "rgid", Type: array(typeinfo.I32, 9), BPOffset: -0x42, ScopeID: 3},
+	}}
+
+	want := []Local{
+		{Name: "rgid", Type: array(typeinfo.I32, 20)},
+		{Name: "c", Type: typeinfo.I16},
+		{Name: "rgsz", Type: array(array(char, 32), 16)},
+	}
+	got := Lower(sem.Func{}, fn).Locals
+	if !slices.EqualFunc(got, want, func(a, b Local) bool { return a.Name == b.Name && typeinfo.Equals(a.Type, b.Type) }) {
+		t.Fatalf("locals = %v, want %v", got, want)
 	}
 }
 

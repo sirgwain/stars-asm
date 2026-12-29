@@ -14,7 +14,7 @@ import (
 func RenderDumpRegion(w io.Writer, fn region.Func, opt DumpOptions) error {
 	var src strings.Builder
 	src.WriteString(fn.Decl + " {\n")
-	src.WriteString(renderIRLocals(uniqueIRLocals(fn.Locals)))
+	src.WriteString(renderIRLocals(fn.Locals))
 	writeRegionNodes(&src, fn.Body, 1)
 	src.WriteString("}\n")
 

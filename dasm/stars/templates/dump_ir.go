@@ -41,7 +41,7 @@ func NewDumpIRView(fn ir.Func, opt DumpIROptions) DumpIRView {
 	view := DumpIRView{
 		Options: opt,
 		Func:    fn,
-		Locals:  uniqueIRLocals(fn.Locals),
+		Locals:  fn.Locals,
 	}
 	view.setIRBlocks()
 	return view
@@ -127,19 +127,6 @@ func renderIRLocals(locals []ir.Local) string {
 	}
 	out.WriteString("\n")
 	return out.String()
-}
-
-// uniqueIRLocals returns the first named local for each local name.
-func uniqueIRLocals(locals []ir.Local) []ir.Local {
-	out := make([]ir.Local, 0, len(locals))
-	seen := map[string]bool{}
-	for _, l := range locals {
-		if l.Name != "" && !seen[l.Name] {
-			seen[l.Name] = true
-			out = append(out, l)
-		}
-	}
-	return out
 }
 
 // irBlocksInRange returns IR blocks that intersect the requested address range.

@@ -61,8 +61,44 @@ func Lower(src sem.Func, fn *typeinfo.Function) Func {
 		}
 		out.Blocks = append(out.Blocks, block)
 	}
-	out.Locals = append(out.Locals, l.temps...)
+	out.Locals = mergeLocals(append(out.Locals, l.temps...))
 	return out
+}
+
+// mergeLocals returns one declaration per local name, in first-declared order.
+// The original's block-scoped locals become function-level ones, so locals
+// that share a name share a declaration. It has the first local's type, with
+// arrays grown to hold every block's array.
+func mergeLocals(locals []Local) []Local {
+	out := make([]Local, 0, len(locals))
+	index := make(map[string]int, len(locals))
+	for _, local := range locals {
+		if local.Name == "" {
+			continue
+		}
+		i, ok := index[local.Name]
+		if !ok {
+			index[local.Name] = len(out)
+			out = append(out, local)
+			continue
+		}
+		out[i].Type = mergeArrayTypes(out[i].Type, local.Type)
+	}
+	return out
+}
+
+// mergeArrayTypes returns a, or for two arrays, an array of a's element type
+// with the larger count in each dimension.
+func mergeArrayTypes(a, b typeinfo.Type) typeinfo.Type {
+	aa, ok := a.(*typeinfo.Array)
+	if !ok {
+		return a
+	}
+	ba, ok := b.(*typeinfo.Array)
+	if !ok || typeinfo.Equals(aa, ba) {
+		return a
+	}
+	return &typeinfo.Array{Elem: mergeArrayTypes(aa.Elem, ba.Elem), Count: max(aa.Count, ba.Count)}
 }
 
 // lowerEffect lowers an effect into an ordered sequence of statements.
