@@ -415,6 +415,13 @@ func ProcessorSpecs() []Processor {
 			Func:    func(ctx *FuncContext) SemFuncProcessor { return &returnTempsProcessor{fs: ctx.fs} },
 		},
 		{
+			Name:    "split-locals",
+			Purpose: "Rename a block-scoped local whose writes would replace the value of a same-named local still in use, since lowering declares one variable per name.",
+			Func: func(ctx *FuncContext) SemFuncProcessor {
+				return &splitLocalsProcessor{fs: ctx.fs}
+			},
+		},
+		{
 			// Last before lowering, so no earlier pass sees an expression
 			// with a side effect other than a call.
 			Name:    "post-increments",

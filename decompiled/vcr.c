@@ -623,6 +623,7 @@ void DrawVCR(HDC hdc, int16_t iStart, int16_t iEnd) {
     DV      dv;
     int16_t xT;
     int16_t cshNew;
+    HBRUSH  hbrSav_38e7;
     char   *t_merge_2766_0001;
     uint8_t t_merge_2d54_0001;
 
@@ -936,12 +937,12 @@ void DrawVCR(HDC hdc, int16_t iStart, int16_t iEnd) {
         }
         if ((vbrcVCRFocus == (((y & 0xf) << 4 | (x & 0xf)) & 0xff) && viVCRFocus == -1) ||
             (viVCRFocus >= 0 && vrgtok[viVCRFocus].brc == (((y & 0xf) << 4 | (x & 0xf)) & 0xff) && vrgtok[viVCRFocus].csh > 0)) {
-            hbrSav = SelectObject(hdc, hbrBlue);
+            hbrSav_38e7 = SelectObject(hdc, hbrBlue);
             PatBlt(hdc, (dxyVCRSquare + 3) * x + 10, (dxyVCRSquare + 3) * y + 10, dxyVCRSquare + 1, 2, PATCOPY);
             PatBlt(hdc, (dxyVCRSquare + 3) * x + 10, (dxyVCRSquare + 3) * y + 10, 2, dxyVCRSquare + 1, PATCOPY);
             PatBlt(hdc, (dxyVCRSquare + 3) * x + 10, (dxyVCRSquare + 3) * y + 10 + dxyVCRSquare, dxyVCRSquare + 1, 2, PATCOPY);
             PatBlt(hdc, (dxyVCRSquare + 3) * x + 10 + dxyVCRSquare, (dxyVCRSquare + 3) * y + 10, 2, dxyVCRSquare + 1, PATCOPY);
-            SelectObject(hdc, hbrSav);
+            SelectObject(hdc, hbrSav_38e7);
         }
     }
     if (vlpbrVCR->ctok > 0) {

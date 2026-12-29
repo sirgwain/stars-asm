@@ -216,6 +216,7 @@ void DrawMineSurvey(HDC hdc, RECT *prc) {
     int16_t    ifl;
     int32_t    cMines;
     int16_t    iPass;
+    HDC        hdcMem_2201;
     uint16_t   t_merge_1d8c_0001;
     int16_t    t_merge_3357_0001;
 
@@ -538,18 +539,18 @@ void DrawMineSurvey(HDC hdc, RECT *prc) {
             dyRow = dyRow + 1 & 0xfffe;
             yCur = rc.top + 2;
             if (pl.fStarbase != 0) {
-                hdcMem = CreateCompatibleDC(hdc);
-                hbmpSav = SelectObject(hdcMem, hbmpMono);
+                hdcMem_2201 = CreateCompatibleDC(hdc);
+                hbmpSav = SelectObject(hdcMem_2201, hbmpMono);
                 crTextSav = SetTextColor(hdc, 0);
                 crBkSav = SetBkColor(hdc, 0xffffff);
-                BitBlt(hdc, rc.right - 22, yCur + 2, 13, 16, hdcMem, 0, 12, SRCAND);
+                BitBlt(hdc, rc.right - 22, yCur + 2, 13, 16, hdcMem_2201, 0, 12, SRCAND);
                 SetTextColor(hdc, 0xffff);
                 SetBkColor(hdc, 0);
-                BitBlt(hdc, rc.right - 22, yCur + 2, 13, 16, hdcMem, 0, 12, SRCPAINT);
+                BitBlt(hdc, rc.right - 22, yCur + 2, 13, 16, hdcMem_2201, 0, 12, SRCPAINT);
                 SetTextColor(hdc, crTextSav);
                 SetBkColor(hdc, crBkSav);
-                SelectObject(hdcMem, hbmpSav);
-                DeleteDC(hdcMem);
+                SelectObject(hdcMem_2201, hbmpSav);
+                DeleteDC(hdcMem_2201);
             }
             if (pl.det >= detSome) {
                 c = CchGetString((fShortLabels == 0) + 548, szWork);

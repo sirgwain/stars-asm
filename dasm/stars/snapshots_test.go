@@ -105,6 +105,8 @@ func TestDASM_RecoverySnapshots(t *testing.T) {
 		{name: "InitInstance", want: []string{"hAccel = LoadAccelerators(", "if (hAccel == 0)", "hAccelTitle = LoadAccelerators(", "if (hAccelTitle == 0)"}, absent: []string{"t_call_"}, once: "MAKEINTRESOURCE(IDA_MAIN)"},
 		{name: "SetVisPFPlanets", want: []string{"rgStargateRange[i] = StargateRangeFromLppl(NULL, iPlr, i);", "if (rgStargateRange[i] > 0)"}, absent: []string{"t_call_"}, once: "StargateRangeFromLppl(NULL, iPlr, i)"},
 		{name: "FGenerateTurn", want: []string{"rglpshdef[i][ish].hul.rghs[0].cItem = 1;", "StarsCopyFile(szBase, szT);"}, absent: []string{"t_fields_", "StarsCopyFile(szT, szBase);"}},
+		{name: "DrawMineSurvey", want: []string{"hdcMem = CreateCompatibleDC(hdc);", "hdcMem_2201 = CreateCompatibleDC(hdc);", "DeleteDC(hdcMem_2201);", "DeleteDC(hdcMem);"}},
+		{name: "DrawVCR", want: []string{"hbrSav = SelectObject(hdc, hbrButtonFace);", "hbrSav_38e7 = SelectObject(hdc, hbrBlue);", "SelectObject(hdc, hbrSav_38e7);", "SelectObject(hdc, hbrSav);"}},
 		{name: "WinMain", want: []string{"for (; *lpT == ' '; lpT++)", "if (*lpT == '-' || *lpT == '/')", "for (lpT++; *lpT != 0 && *lpT != ' '; lpT++) {", "case 'F':", "i = 10 * i + *lpT - '0';", "ini.fCmdLine = szBase[0] != 0;"}, absent: []string{"goto ", "(uint16_t)(*lpT", "? 0 : 1"}},
 		{name: "FillBuildPartsLB", want: []string{"sz[1] = i + 'A';", "sz[2] = part.pcom->ibmp % 26 + 'A';"}, absent: []string{"LOBYTE"}},
 		{name: "FakeListProc", want: []string{"CallWindowProc(lpfnRealListProc, hwnd, WM_LBUTTONDOWN, wParam, lParam);", "1 << (szWork[0] - 'A')"}},
